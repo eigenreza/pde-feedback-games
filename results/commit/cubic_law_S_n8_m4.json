@@ -1,0 +1,330 @@
+{
+ "cases": [
+  {
+   "n": 8,
+   "weights": "S",
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "cubic_modes": 2,
+   "cut_in_standard_deviations": 2.0,
+   "kappa": 0.0,
+   "nash": {
+    "leader_cost": 9.803426588677642,
+    "follower_cost": 13.85950052220407
+   },
+   "linear_law": {
+    "leader_cost": 9.543740848307884,
+    "follower_cost": 14.36006744148819
+   },
+   "model": {
+    "j2": 9.543740848307717,
+    "j4": 0.0,
+    "j6": 0.0,
+    "g": [
+     -0.004752170084444587,
+     -0.006698350807780539,
+     0.04417499579392407,
+     0.07753446229349269
+    ],
+    "h": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "H": [
+     [
+      0.06256097022063445,
+      0.006448372428139891,
+      0.026283397249290755,
+      0.042677973207741055
+     ],
+     [
+      0.006448372428139891,
+      0.026763239208945234,
+      0.02661247327999184,
+      0.08088798008083428
+     ],
+     [
+      0.026283397249290755,
+      0.02661247327999184,
+      0.06984530261349428,
+      0.16229878926112198
+     ],
+     [
+      0.042677973207741055,
+      0.08088798008083428,
+      0.16229878926112198,
+      0.46359697732467414
+     ]
+    ],
+    "eigenvalues_of_H": [
+     0.008501356602211482,
+     0.013303034779313569,
+     0.059757875933406604,
+     0.5412042220528165
+    ]
+   },
+   "follower_base": {
+    "2": 14.360067441488193,
+    "4": 0.0,
+    "6": 0.0
+   },
+   "scales": [
+    {
+     "eps": 0.2,
+     "coefficients": [
+      6.672039412688441,
+      17.84176170432756,
+      -19.81633811577384,
+      1.119622745306635
+     ],
+     "size_of_cubic_over_linear": 0.17760182181975176,
+     "model_leader_cost_linear": 0.38174963393230876,
+     "model_leader_cost_cubic": 0.38099779845198073,
+     "model_leader_change_percent": -0.19694464997479155,
+     "model_follower_cost_linear": 0.5744026976595278,
+     "model_follower_cost_cubic": 0.5742644812857308,
+     "model_follower_change_percent": -0.024062626161078498,
+     "samples": 256,
+     "samples_from_which_the_cubic_law_does_not_stabilize": 0,
+     "follower_gain_from_deviating_linear": [
+      -2.173016641139034e-11,
+      -1.3995220539482534e-10,
+      -4.698578824996648e-11,
+      -7.570897933669075e-11,
+      6.806120396987622e-11,
+      3.882776901276239e-11,
+      5.4561808867598236e-12,
+      4.005997737349617e-11
+     ],
+     "follower_gain_from_deviating_cubic": [
+      1.6111044406591065e-10,
+      1.1949719311735215e-11,
+      2.6462727212232957e-11,
+      2.020108267677721e-07,
+      2.1342600347667467e-10,
+      7.197827870805848e-11,
+      -3.8702442402155246e-11,
+      9.86388766835298e-07
+     ],
+     "simulated_leader_cost_linear": 0.37157040238144246,
+     "simulated_leader_cost_cubic": 0.370966125311948,
+     "simulated_leader_change_percent": -0.16262788037517173,
+     "standard_error_of_change_percent": 0.04210882881793268,
+     "polynomial_on_samples_change_percent": -0.18822074105250744,
+     "largest_polynomial_error_linear": 1.0158506342648773e-09,
+     "largest_polynomial_error_cubic": 0.014781684647990073
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "weights": "S",
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "cubic_modes": 2,
+   "cut_in_standard_deviations": 2.0,
+   "kappa": 1.0,
+   "nash": {
+    "leader_cost": 9.803426588677642,
+    "follower_cost": 13.85950052220407
+   },
+   "linear_law": {
+    "leader_cost": 9.543740848307884,
+    "follower_cost": 14.36006744148819
+   },
+   "model": {
+    "j2": 9.543740848307717,
+    "j4": -4.882649663377891,
+    "j6": 2.2351801970942264,
+    "g": [
+     -0.004752170084257656,
+     -0.00669835080776604,
+     0.04417499579445838,
+     0.07753446229336802
+    ],
+    "h": [
+     -0.5724141318541595,
+     -0.21518976362490005,
+     -0.4187247614106202,
+     -0.8487398473325671
+    ],
+    "H": [
+     [
+      0.0625609702178962,
+      0.006448372431061777,
+      0.026283397257464314,
+      0.04267797310099897
+     ],
+     [
+      0.006448372431061777,
+      0.02676323920290047,
+      0.026612473269450376,
+      0.08088797996692265
+     ],
+     [
+      0.026283397257464314,
+      0.026612473269450376,
+      0.0698453026220105,
+      0.1622987891191131
+     ],
+     [
+      0.04267797310099897,
+      0.08088797996692265,
+      0.1622987891191131,
+      0.46359697736994
+     ]
+    ],
+    "eigenvalues_of_H": [
+     0.008501356704719076,
+     0.013303034785627539,
+     0.05975787597265554,
+     0.5412042219497455
+    ]
+   },
+   "follower_base": {
+    "2": 14.360067441488193,
+    "4": -8.495005431595752,
+    "6": 2.9540710331748987
+   },
+   "scales": [
+    {
+     "eps": 0.2,
+     "coefficients": [
+      10.623414835285308,
+      21.027346976567774,
+      -18.17276266679285,
+      0.5400403786276183
+     ],
+     "size_of_cubic_over_linear": 0.1957116486917289,
+     "model_leader_cost_linear": 0.37408044600351814,
+     "model_leader_cost_cubic": 0.3732080971858508,
+     "model_leader_change_percent": -0.23319818691061475,
+     "model_follower_cost_linear": 0.5609997495150978,
+     "model_follower_cost_cubic": 0.5628493182493405,
+     "model_follower_change_percent": 0.3296915436845332,
+     "samples": 256,
+     "samples_from_which_the_cubic_law_does_not_stabilize": 0,
+     "follower_gain_from_deviating_linear": [
+      -1.741000705035697e-11,
+      -1.6722913726447643e-12,
+      -4.8042363773501926e-11,
+      -1.220212556279398e-10,
+      1.1059192837566258e-10,
+      3.087801722607575e-11,
+      -2.5474600831465947e-11,
+      2.33118611927779e-09
+     ],
+     "follower_gain_from_deviating_cubic": [
+      -4.0140874982456886e-11,
+      4.12857533698362e-13,
+      3.986226320970496e-11,
+      1.5879922392539128e-07,
+      1.165761878845995e-10,
+      3.861765410130139e-11,
+      -1.1611867892387179e-10,
+      9.546161796932457e-07
+     ],
+     "simulated_leader_cost_linear": 0.3640629717103004,
+     "simulated_leader_cost_cubic": 0.36337016099589625,
+     "simulated_leader_change_percent": -0.1902996921520014,
+     "standard_error_of_change_percent": 0.05402818293493857,
+     "polynomial_on_samples_change_percent": -0.22342838273058102,
+     "largest_polynomial_error_linear": 4.332905906324982e-05,
+     "largest_polynomial_error_cubic": 0.013315155889484108
+    },
+    {
+     "eps": 0.1,
+     "coefficients": [
+      30.63953306230632,
+      74.55263211230643,
+      -77.62177688725654,
+      3.898908566414882
+     ],
+     "size_of_cubic_over_linear": 0.1804244101102718,
+     "model_leader_cost_linear": 0.0949513786969365,
+     "model_leader_cost_cubic": 0.09476060317269593,
+     "model_leader_change_percent": -0.20091917237924942,
+     "model_follower_cost_linear": 0.14275412794275555,
+     "model_follower_cost_cubic": 0.14284523173381364,
+     "model_follower_change_percent": 0.06381867366709132,
+     "samples": 256,
+     "samples_from_which_the_cubic_law_does_not_stabilize": 0,
+     "follower_gain_from_deviating_linear": [
+      1.1676392903719692e-10,
+      7.070414825831865e-11,
+      1.0499463917792168e-10,
+      1.1153249101512572e-10,
+      3.4198121463539665e-10,
+      -5.0818244857002334e-11,
+      -2.2915064100908358e-11,
+      2.6670490661709165e-11
+     ],
+     "follower_gain_from_deviating_cubic": [
+      1.2424967768706849e-11,
+      1.1752590787180445e-10,
+      1.2240748626221967e-10,
+      1.9120436916576184e-07,
+      1.8905821454553167e-10,
+      6.636256582999448e-11,
+      5.883906137835238e-11,
+      9.636441415847076e-07
+     ],
+     "simulated_leader_cost_linear": 0.09241692918886107,
+     "simulated_leader_cost_cubic": 0.09226494215430299,
+     "simulated_leader_change_percent": -0.16445800124725518,
+     "standard_error_of_change_percent": 0.044409676617797614,
+     "polynomial_on_samples_change_percent": -0.19161589059688644,
+     "largest_polynomial_error_linear": 6.759642083630839e-07,
+     "largest_polynomial_error_cubic": 0.01439683553144031
+    },
+    {
+     "eps": 0.4,
+     "coefficients": [
+      5.619385278530059,
+      7.6460256926331125,
+      -3.3105091116769385,
+      -0.2996766683191935
+     ],
+     "size_of_cubic_over_linear": 0.31949862049643807,
+     "model_leader_cost_linear": 1.411158002434059,
+     "model_leader_cost_cubic": 1.401393847467718,
+     "model_leader_change_percent": -0.6919249970236738,
+     "model_follower_cost_linear": 2.092238526541144,
+     "model_follower_cost_cubic": 2.122034796963551,
+     "model_follower_change_percent": 1.424133531833274,
+     "samples": 256,
+     "samples_from_which_the_cubic_law_does_not_stabilize": 0,
+     "follower_gain_from_deviating_linear": [
+      -9.648828451358527e-11,
+      3.4840018283400515e-12,
+      -1.983608685687873e-11,
+      6.195308390413228e-08,
+      -4.945046447340072e-11,
+      5.413129351158608e-11,
+      5.480284159223039e-10,
+      9.217758171082688e-06
+     ],
+     "follower_gain_from_deviating_cubic": [
+      -5.65759559494001e-11,
+      2.9532668214644134e-12,
+      2.951216660577177e-11,
+      7.567454017719214e-08,
+      1.6219615460202893e-10,
+      3.4300092461876815e-11,
+      5.165956472586478e-10,
+      6.933502323464769e-06
+     ],
+     "simulated_leader_cost_linear": 1.3722982151996437,
+     "simulated_leader_cost_cubic": 1.3639994531492872,
+     "simulated_leader_change_percent": -0.6047345947432656,
+     "standard_error_of_change_percent": 0.128390667669526,
+     "polynomial_on_samples_change_percent": -0.7010600256506375,
+     "largest_polynomial_error_linear": 0.002819508585731601,
+     "largest_polynomial_error_cubic": 0.009757584497589662
+    }
+   ]
+  }
+ ]
+}

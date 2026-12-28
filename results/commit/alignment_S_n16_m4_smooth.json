@@ -1,0 +1,8006 @@
+{
+ "weights": "S",
+ "n": 16,
+ "leader_modes": 4,
+ "ensemble_exponent": 2.0,
+ "path": [
+  {
+   "theta": 0.0,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 29.84586314116012,
+     "follower_cost": 29.845863141160052,
+     "kernel_norm": 8.177829956118211,
+     "follower_kernel_norm": 9.196663551923923,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 29.84586314220211,
+     "follower_cost": 29.845863142202486,
+     "kernel_norm": 8.177899618236275,
+     "unstable_without_follower": 1,
+     "hits": 19,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.58355149137843,
+       3.0605895228708824,
+       -0.021670374210933888,
+       -0.010540917206200645,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 1.9983704944966543,
+     "hessian_largest": 2.001144732490612,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.672359641683709e-07,
+     "iterations": 2,
+     "distance_from_nash": [
+      0.006578540137087674
+     ],
+     "leader_change_percent": 3.4912362922187265e-09,
+     "follower_change_percent": 3.492724234476426e-09
+    }
+   ],
+   "starts": 19,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1309,
+   "lyapunov_solves": 3864,
+   "team": {
+    "leader_cost": 29.84586314116024,
+    "follower_cost": 29.84586314116024
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.05,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 29.002587664555676,
+     "follower_cost": 29.201111541105995,
+     "kernel_norm": 8.127081917188699,
+     "follower_kernel_norm": 9.156142967912425,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 29.002518331084904,
+     "follower_cost": 29.20156320271086,
+     "kernel_norm": 8.232605384285003,
+     "unstable_without_follower": 1,
+     "hits": 20,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.523502688150281,
+       3.281788011892701,
+       -0.11641576402646335,
+       -0.6237094913799196,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 1.6669960718554104,
+     "hessian_largest": 2.14195104446802,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.133809734455465e-09,
+     "iterations": 6,
+     "distance_from_nash": [
+      0.6499700233808013
+     ],
+     "leader_change_percent": -0.0002390596024553385,
+     "follower_change_percent": 0.0015467274395739121
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 793,
+   "lyapunov_solves": 2314,
+   "team": {
+    "leader_cost": 29.002044180638567,
+    "follower_cost": 29.19738894462375
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.1,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 28.159964163422824,
+     "follower_cost": 28.563523146012095,
+     "kernel_norm": 8.078489109398241,
+     "follower_kernel_norm": 9.120110710273538,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 28.15900619801134,
+     "follower_cost": 28.567854482835898,
+     "kernel_norm": 8.721025167457604,
+     "unstable_without_follower": 1,
+     "hits": 20,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.485958569696712,
+       3.817976143715082,
+       -0.35878896141893096,
+       -2.3045678361462327,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 1.2953823204457249,
+     "hessian_largest": 2.086297631733471,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 5.34508692926266e-07,
+     "iterations": 10,
+     "distance_from_nash": [
+      2.4173708340928295
+     ],
+     "leader_change_percent": -0.003401870137065192,
+     "follower_change_percent": 0.015163874574092505
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1224,
+   "lyapunov_solves": 3607,
+   "team": {
+    "leader_cost": 28.158225220117068,
+    "follower_cost": 28.54891474808752
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.15,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 27.3173886650905,
+     "follower_cost": 27.932697008857495,
+     "kernel_norm": 8.03195911179336,
+     "follower_kernel_norm": 9.088423744935767,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 27.31339480709459,
+     "follower_cost": 27.947500173084645,
+     "kernel_norm": 9.934857731559877,
+     "unstable_without_follower": 1,
+     "hits": 20,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.4572063717684065,
+       4.577072089266005,
+       -0.6722409366698407,
+       -4.6572496699145445,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.9670297739031956,
+     "hessian_largest": 1.998160179047553,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.934261270069751e-07,
+     "iterations": 8,
+     "distance_from_nash": [
+      4.895057655884754
+     ],
+     "leader_change_percent": -0.014620204166937264,
+     "follower_change_percent": 0.05299582858918233
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1191,
+   "lyapunov_solves": 3508,
+   "team": {
+    "leader_cost": 27.314406259595422,
+    "follower_cost": 27.90044055155108
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.2,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 26.47431905707981,
+     "follower_cost": 27.308257429370187,
+     "kernel_norm": 7.987404948474462,
+     "follower_kernel_norm": 9.06093917606405,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 26.464221577295117,
+     "follower_cost": 27.340874743514995,
+     "kernel_norm": 11.839290104043489,
+     "unstable_without_follower": 1,
+     "hits": 20,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.427572341764404,
+       5.462239454391609,
+       -0.9918060915761145,
+       -7.360721438497634,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.7158773822392653,
+     "hessian_largest": 1.9241636772410473,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.6636679713010346e-07,
+     "iterations": 8,
+     "distance_from_nash": [
+      7.742442552823688
+     ],
+     "leader_change_percent": -0.0381406591154362,
+     "follower_change_percent": 0.11944121381296177
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1220,
+   "lyapunov_solves": 3595,
+   "team": {
+    "leader_cost": 26.470587299073635,
+    "follower_cost": 27.251966355014467
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.25,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 25.630271932397104,
+     "follower_cost": 26.689848975603347,
+     "kernel_norm": 7.944744297306368,
+     "follower_kernel_norm": 9.03751104135893,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 25.610727638074415,
+     "follower_cost": 26.747086362350593,
+     "kernel_norm": 14.286788459466285,
+     "unstable_without_follower": 1,
+     "hits": 20,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.394009927959114,
+       6.418539617319546,
+       -1.284721303174197,
+       -10.324378045424865,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.5333469823767006,
+     "hessian_largest": 1.8540628838516149,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.7053341738424097e-07,
+     "iterations": 10,
+     "distance_from_nash": [
+      10.85426969039345
+     ],
+     "leader_change_percent": -0.0762547286827041,
+     "follower_change_percent": 0.21445376779601102
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1271,
+   "lyapunov_solves": 3748,
+   "team": {
+    "leader_cost": 25.626768338552203,
+    "follower_cost": 26.603492158478275
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.3,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 24.7848197522942,
+     "follower_cost": 26.077131749000863,
+     "kernel_norm": 7.903898796002902,
+     "follower_kernel_norm": 9.017987442121658,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 24.752595171744268,
+     "follower_cost": 26.16525592890092,
+     "kernel_norm": 17.236604245323832,
+     "unstable_without_follower": 1,
+     "hits": 20,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.356649298648675,
+       7.428489776198924,
+       -1.5428894273521894,
+       -13.61680097770693,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.39991567106514403,
+     "hessian_largest": 1.7854202018177043,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.4148380290956864e-07,
+     "iterations": 11,
+     "distance_from_nash": [
+      14.290744090391641
+     ],
+     "leader_change_percent": -0.13001740933359002,
+     "follower_change_percent": 0.33793662872233915
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 663,
+   "lyapunov_solves": 1924,
+   "team": {
+    "leader_cost": 24.782949378030448,
+    "follower_cost": 25.955017961941767
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.35,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 23.937588177337673,
+     "follower_cost": 25.46977692681471,
+     "kernel_norm": 7.864793446887368,
+     "follower_kernel_norm": 9.002208080686227,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 23.88971110765543,
+     "follower_cost": 25.594801863354263,
+     "kernel_norm": 20.766237592960163,
+     "unstable_without_follower": 1,
+     "hits": 14,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-9",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.316247329688719,
+       8.495246778782018,
+       -1.7713214416047922,
+       -17.389719701484537,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.29958529811777357,
+     "hessian_largest": 1.7169174099669071,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.8387707893196668e-07,
+     "iterations": 11,
+     "distance_from_nash": [
+      18.19947370947584
+     ],
+     "leader_change_percent": -0.20000790943329097,
+     "follower_change_percent": 0.4908756637280415
+    },
+    {
+     "leader_cost": 24.203216056194073,
+     "follower_cost": 26.1251267136007,
+     "kernel_norm": 59.27916174149029,
+     "unstable_without_follower": 2,
+     "hits": 6,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-8",
+      "random-2.0-10"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.104728904663942,
+       -5.776079438868003,
+       3.7009195496587344,
+       58.56356719477705,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.35457756676112506,
+     "hessian_largest": 17.43633674119415,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.482672178314169e-07,
+     "iterations": 18,
+     "distance_from_nash": [
+      59.4095188724986
+     ],
+     "leader_change_percent": 1.1096685133378483,
+     "follower_change_percent": 2.573048789037625
+    }
+   ],
+   "starts": 20,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1104,
+   "lyapunov_solves": 3247,
+   "team": {
+    "leader_cost": 23.93913041750886,
+    "follower_cost": 25.306543765405337
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.4,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 23.088253436003082,
+     "follower_cost": 24.867462626454177,
+     "kernel_norm": 7.827356120458667,
+     "follower_kernel_norm": 8.990002274281194,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 23.02205084811406,
+     "follower_cost": 25.035347177842716,
+     "kernel_norm": 25.03712696709231,
+     "unstable_without_follower": 1,
+     "hits": 15,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.273211046112139,
+       9.631748672062463,
+       -1.981743448063303,
+       -21.8462866013722,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.22228257600670068,
+     "hessian_largest": 1.6467015042264088,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.4933206963641854e-08,
+     "iterations": 14,
+     "distance_from_nash": [
+      22.78190654170012
+     ],
+     "leader_change_percent": -0.2867370980335357,
+     "follower_change_percent": 0.6751173366998146
+    },
+    {
+     "leader_cost": 23.315015599080944,
+     "follower_cost": 25.725221497061,
+     "kernel_norm": 69.97196796163486,
+     "unstable_without_follower": 2,
+     "hits": 6,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.045250742585645,
+       -6.31335118153469,
+       4.025834251915252,
+       69.30703787724623,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3389871460824749,
+     "hessian_largest": 16.576161401050975,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 2.6374756406391194e-07,
+     "iterations": 18,
+     "distance_from_nash": [
+      70.1220377963144
+     ],
+     "leader_change_percent": 0.982153819934494,
+     "follower_change_percent": 3.449322045805883
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1000,
+   "lyapunov_solves": 2933,
+   "team": {
+    "leader_cost": 23.095311456987268,
+    "follower_cost": 24.658069568868967
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.45,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 22.236539623106445,
+     "follower_cost": 24.26987014057728,
+     "kernel_norm": 7.791517155750964,
+     "follower_kernel_norm": 8.981187502064028,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 22.149635584443963,
+     "follower_cost": 24.48654954379585,
+     "kernel_norm": 30.269328372470305,
+     "unstable_without_follower": 1,
+     "hits": 14,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.2272378376440285,
+       10.854402956120204,
+       -2.1899207769621314,
+       -27.22839431210296,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1626854171528135,
+     "hessian_largest": 1.5728457474565274,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.858668361476908e-08,
+     "iterations": 13,
+     "distance_from_nash": [
+      28.279545351716813
+     ],
+     "leader_change_percent": -0.39081637761739685,
+     "follower_change_percent": 0.8927917700568986
+    },
+    {
+     "leader_cost": 22.40722642662347,
+     "follower_cost": 25.31156057757755,
+     "kernel_norm": 77.6716095480207,
+     "unstable_without_follower": 2,
+     "hits": 7,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.02448847701491,
+       -6.763924933172632,
+       4.079169690356085,
+       77.03372094418249,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.30114245507734694,
+     "hessian_largest": 15.792704036799826,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 3.3274770837950364e-07,
+     "iterations": 21,
+     "distance_from_nash": [
+      77.83572204121931
+     ],
+     "leader_change_percent": 0.7675960666994297,
+     "follower_change_percent": 4.292113764789565
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 721,
+   "lyapunov_solves": 2096,
+   "team": {
+    "leader_cost": 22.251492496465712,
+    "follower_cost": 24.009595372332708
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.5,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 21.382215847706096,
+     "follower_cost": 23.676680588901128,
+     "kernel_norm": 7.757209052640883,
+     "follower_kernel_norm": 8.975568521583481,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 21.272527174362338,
+     "follower_cost": 23.947892507943596,
+     "kernel_norm": 36.7152193035133,
+     "unstable_without_follower": 1,
+     "hits": 14,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.177129021993543,
+       12.17799044071805,
+       -2.4141826310709384,
+       -33.79888191281405,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.11783858100520646,
+     "hessian_largest": 1.4940925382802872,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.188592637382048e-08,
+     "iterations": 12,
+     "distance_from_nash": [
+      34.95556825663865
+     ],
+     "leader_change_percent": -0.5129902070253648,
+     "follower_change_percent": 1.1454811751339986
+    },
+    {
+     "leader_cost": 21.483119050936903,
+     "follower_cost": 24.896829565369995,
+     "kernel_norm": 83.15204730968487,
+     "unstable_without_follower": 2,
+     "hits": 7,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.026676407139097,
+       -7.185822500900143,
+       3.8874877919491464,
+       82.5299553915347,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.2659839992844295,
+     "hessian_largest": 15.247100709676188,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 7.024812295954636e-08,
+     "iterations": 16,
+     "distance_from_nash": [
+      83.32980143531904
+     ],
+     "leader_change_percent": 0.4719024630070416,
+     "follower_change_percent": 5.153378540067958
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 733,
+   "lyapunov_solves": 2132,
+   "team": {
+    "leader_cost": 21.407673535944024,
+    "follower_cost": 23.361121175796374
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.55,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 20.52509317998618,
+     "follower_cost": 23.087572022655653,
+     "kernel_norm": 7.724366248024927,
+     "follower_kernel_norm": 8.972937064012974,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 20.3908451325533,
+     "follower_cost": 23.418393749694022,
+     "kernel_norm": 44.60922587576719,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.120701429727917,
+       13.609389052882333,
+       -2.6732508169040607,
+       -41.79613503735837,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.08530902550028492,
+     "hessian_largest": 1.4106268785028986,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 3.986548519722276e-08,
+     "iterations": 17,
+     "distance_from_nash": [
+      43.049127790388425
+     ],
+     "leader_change_percent": -0.6540679072959542,
+     "follower_change_percent": 1.432899599463021
+    },
+    {
+     "leader_cost": 20.544538588349525,
+     "follower_cost": 24.489221229082016,
+     "kernel_norm": 86.543917308935,
+     "unstable_without_follower": 2,
+     "hits": 9,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.045246739703665,
+       -7.578021340619897,
+       3.4353739343762184,
+       85.93064886013603,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.23614542011885284,
+     "hessian_largest": 14.945810092580242,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.260288692342761e-08,
+     "iterations": 20,
+     "distance_from_nash": [
+      86.73623387236485
+     ],
+     "leader_change_percent": 0.0947396837267808,
+     "follower_change_percent": 6.071011733286357
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1022,
+   "lyapunov_solves": 2999,
+   "team": {
+    "leader_cost": 20.563854575422607,
+    "follower_cost": 22.7126469792599
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.6,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 19.66502137657803,
+     "follower_cost": 22.502217001191305,
+     "kernel_norm": 7.692924964528769,
+     "follower_kernel_norm": 8.973072087042091,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 19.50479905007411,
+     "follower_cost": 22.89624258381465,
+     "kernel_norm": 54.074561002823636,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       7.0549640622878105,
+       15.139702066346462,
+       -2.9818207523643196,
+       -51.34378050037761,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0626469742963358,
+     "hessian_largest": 1.3246785346134347,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.763330544528767e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      52.6848881148738
+     ],
+     "leader_change_percent": -0.8147579574703762,
+     "follower_change_percent": 1.751052274549151
+    },
+    {
+     "leader_cost": 19.59258653455651,
+     "follower_cost": 24.096574186728326,
+     "kernel_norm": 87.697565941304,
+     "unstable_without_follower": 2,
+     "hits": 9,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.07661739828496,
+       -7.924319741001928,
+       2.6900142740322677,
+       87.0856289686886,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.2106177402429113,
+     "hessian_largest": 14.923540050839154,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 2.0841810757357598e-07,
+     "iterations": 21,
+     "distance_from_nash": [
+      87.90621688611715
+     ],
+     "leader_change_percent": -0.3683435712294315,
+     "follower_change_percent": 7.0853337937884655
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1010,
+   "lyapunov_solves": 2963,
+   "team": {
+    "leader_cost": 19.720035614900688,
+    "follower_cost": 22.0641727827233
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.65,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 18.80188539134703,
+     "follower_cost": 21.920280639454806,
+     "kernel_norm": 7.662823117584628,
+     "follower_kernel_norm": 8.97574053372516,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 18.61472794701408,
+     "follower_cost": 22.378510224343184,
+     "kernel_norm": 64.99430164376322,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.9768239243713674,
+       16.73748687041122,
+       -3.343593867713932,
+       -62.32383241906262,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0474853784162685,
+     "hessian_largest": 1.2405036559178684,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.4982219692330167e-07,
+     "iterations": 15,
+     "distance_from_nash": [
+      63.74608451484756
+     ],
+     "leader_change_percent": -0.9954184936106634,
+     "follower_change_percent": 2.0904366710688964
+    },
+    {
+     "leader_cost": 18.627791647046543,
+     "follower_cost": 23.73131029446846,
+     "kernel_norm": 86.10950611008545,
+     "unstable_without_follower": 2,
+     "hits": 9,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.116509407973621,
+       -8.200380730402486,
+       1.571334655049838,
+       85.48520350600621,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18708061936732992,
+     "hessian_largest": 15.348073663095436,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.7649945453737582e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      86.33795448363642
+     ],
+     "leader_change_percent": -0.9259376954856343,
+     "follower_change_percent": 8.261890825220286
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 836,
+   "lyapunov_solves": 2441,
+   "team": {
+    "leader_cost": 18.8762166543792,
+    "follower_cost": 21.41569858618686
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.7,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 17.93560170113754,
+     "follower_cost": 21.341419101962675,
+     "kernel_norm": 7.634000264639862,
+     "follower_kernel_norm": 8.980698518397327,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 17.649649186061616,
+     "follower_cost": 23.428166398068168,
+     "kernel_norm": 80.27929513642096,
+     "unstable_without_follower": 2,
+     "hits": 9,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.151850060429868,
+       -8.339642928908093,
+       -0.17089408973799255,
+       79.60741874638931,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.16062375059536396,
+     "hessian_largest": 16.838720776666015,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.1489390183826364e-08,
+     "iterations": 19,
+     "distance_from_nash": [
+      80.5355699895387
+     ],
+     "leader_change_percent": -1.5943290882612937,
+     "follower_change_percent": 9.777921918573748
+    },
+    {
+     "leader_cost": 17.7211292512145,
+     "follower_cost": 21.861230232637045,
+     "kernel_norm": 76.91614058174666,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-0"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.884374422964883,
+       18.349120719012113,
+       -3.7449679872470596,
+       -74.28312765634642,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0377259296723347,
+     "hessian_largest": 1.1633254892533254,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.1619922632609176e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      75.7808491391453
+     ],
+     "leader_change_percent": -1.1957917749112221,
+     "follower_change_percent": 2.4356914982592
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1015,
+   "lyapunov_solves": 2978,
+   "team": {
+    "leader_cost": 18.032397693857657,
+    "follower_cost": 20.76722438965062
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.75,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 17.066114491359162,
+     "follower_cost": 20.76527849627488,
+     "kernel_norm": 7.60639757917477,
+     "follower_kernel_norm": 8.98769283994863,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 16.65291096995582,
+     "follower_cost": 23.403726277085596,
+     "kernel_norm": 63.44198638945586,
+     "unstable_without_follower": 2,
+     "hits": 4,
+     "labels": [
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-8",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.101711490902461,
+       -7.8935422866219,
+       -3.7092424418213,
+       62.54269153625222,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1582562965598141,
+     "hessian_largest": 24.463482495883284,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.438970916631145e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      63.752775571143346
+     ],
+     "leader_change_percent": -2.4211927185450106,
+     "follower_change_percent": 12.706055357186903
+    },
+    {
+     "leader_cost": 16.717465252375614,
+     "follower_cost": 23.11839038750207,
+     "kernel_norm": 131.78401967568715,
+     "unstable_without_follower": 3,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-2.0-7",
+      "random-2.0-10",
+      "random-2.0-11"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.412257277061968,
+       -7.265301619759094,
+       7.28418963970658,
+       131.22525203695125,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.26384390460359664,
+     "hessian_largest": 56.6853463086163,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.559572169697091e-08,
+     "iterations": 21,
+     "distance_from_nash": [
+      131.9042744773184
+     ],
+     "leader_change_percent": -2.042932731759617,
+     "follower_change_percent": 11.331954404797983
+    },
+    {
+     "leader_cost": 16.82465502933139,
+     "follower_cost": 21.34004266468218,
+     "kernel_norm": 89.0998922375453,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-1"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.77816785195907,
+       19.91041819544608,
+       -4.1560378273459015,
+       -86.48207810970418,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.031668530812893746,
+     "hessian_largest": 1.097507962187166,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 7.253739432294109e-08,
+     "iterations": 19,
+     "distance_from_nash": [
+      88.05075476406914
+     ],
+     "leader_change_percent": -1.4148473113199136,
+     "follower_change_percent": 2.767909751417043
+    }
+   ],
+   "starts": 21,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1104,
+   "lyapunov_solves": 3245,
+   "team": {
+    "leader_cost": 17.188578733335998,
+    "follower_cost": 20.118750193114092
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.8,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 16.19339175358062,
+     "follower_cost": 20.19149409874299,
+     "kernel_norm": 7.579957832223655,
+     "follower_kernel_norm": 8.996462710180264,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 15.609482765107119,
+     "follower_cost": 24.10193892007333,
+     "kernel_norm": 46.47247181203991,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-3",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.9302638872851565,
+       -6.6164327844106605,
+       -7.7168675593715,
+       44.957706556590516,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3618261797744573,
+     "hessian_largest": 66.61517957134248,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.9870400587546813e-08,
+     "iterations": 25,
+     "distance_from_nash": [
+      46.82418128075696
+     ],
+     "leader_change_percent": -3.6058473564958353,
+     "follower_change_percent": 19.36679278020235
+    },
+    {
+     "leader_cost": 15.70578147517459,
+     "follower_cost": 23.10128643703991,
+     "kernel_norm": 142.1285039365027,
+     "unstable_without_follower": 3,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-4",
+      "random-2.0-7",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.559394475173993,
+       -7.698519517853488,
+       7.051103927644376,
+       141.59272829486093,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18665830981414758,
+     "hessian_largest": 90.22672561262038,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.997237342102159e-08,
+     "iterations": 24,
+     "distance_from_nash": [
+      142.25034512897577
+     ],
+     "leader_change_percent": -3.0111682952288996,
+     "follower_change_percent": 14.410980802446256
+    },
+    {
+     "leader_cost": 15.92606594997419,
+     "follower_cost": 20.81111483060489,
+     "kernel_norm": 100.71848308519773,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-2"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.661492352151117,
+       21.36355946358306,
+       -4.540703009074991,
+       -98.09596167964725,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.028061218404958812,
+     "hessian_largest": 1.0451774538938579,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.713727937856308e-08,
+     "iterations": 17,
+     "distance_from_nash": [
+      99.73188907104931
+     ],
+     "leader_change_percent": -1.6508326833217057,
+     "follower_change_percent": 3.068721555877702
+    }
+   ],
+   "starts": 22,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 921,
+   "lyapunov_solves": 2694,
+   "team": {
+    "leader_cost": 16.344759772814374,
+    "follower_cost": 19.470275996577673
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.85,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 15.317421346120748,
+     "follower_cost": 19.619689829322063,
+     "kernel_norm": 7.554625365071311,
+     "follower_kernel_norm": 9.006741581357856,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 14.489312156387452,
+     "follower_cost": 25.505948209391203,
+     "kernel_norm": 41.26960269276508,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-3",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.827246921025784,
+       -5.7268588339618605,
+       -10.51362056038768,
+       39.06264418019017,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.32685341826512165,
+     "hessian_largest": 208.33933314241995,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.6836362505108178e-10,
+     "iterations": 27,
+     "distance_from_nash": [
+      41.60934785104215
+     ],
+     "leader_change_percent": -5.406322454810713,
+     "follower_change_percent": 30.00179121726989
+    },
+    {
+     "leader_cost": 14.654804947253657,
+     "follower_cost": 23.538586984345834,
+     "kernel_norm": 154.25731830532874,
+     "unstable_without_follower": 3,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-4",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.74497718673534,
+       -8.236776751951496,
+       5.806733738872522,
+       153.77991704226622,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.11207263961804276,
+     "hessian_largest": 128.07366466076425,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 4.210212687452134e-07,
+     "iterations": 25,
+     "distance_from_nash": [
+      154.3808044470209
+     ],
+     "leader_change_percent": -4.325900449522484,
+     "follower_change_percent": 19.974307387708507
+    },
+    {
+     "leader_cost": 15.026159021357643,
+     "follower_cost": 20.271769274511318,
+     "kernel_norm": 111.0826436222301,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-2"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.539412390840624,
+       22.66827984371863,
+       -4.869438452636133,
+       -108.43904950601856,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.02606412014576431,
+     "hessian_largest": 1.006109772301891,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.256859942326323e-07,
+     "iterations": 19,
+     "distance_from_nash": [
+      110.13888353772398
+     ],
+     "leader_change_percent": -1.9015101705540625,
+     "follower_change_percent": 3.3235971152546337
+    }
+   ],
+   "starts": 22,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1051,
+   "lyapunov_solves": 3084,
+   "team": {
+    "leader_cost": 15.50094081229268,
+    "follower_cost": 18.821801800041317
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.9,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 14.438207059894342,
+     "follower_cost": 19.0494778809024,
+     "kernel_norm": 7.53034603858354,
+     "follower_kernel_norm": 9.01825896169037,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 13.243474147981305,
+     "follower_cost": 28.75652050884241,
+     "kernel_norm": 40.33299756615414,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-2.0-7",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.766892893547589,
+       -4.9667649475868,
+       -13.662581617569035,
+       37.177395666243676,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.27398164027597804,
+     "hessian_largest": 767.4450036388666,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 4.55354026425e-06,
+     "iterations": 32,
+     "distance_from_nash": [
+      40.627537852479165
+     ],
+     "leader_change_percent": -8.274801067451795,
+     "follower_change_percent": 50.95700096679066
+    },
+    {
+     "leader_cost": 13.529333376759771,
+     "follower_cost": 25.10488937541504,
+     "kernel_norm": 171.56683890382513,
+     "unstable_without_follower": 3,
+     "hits": 5,
+     "labels": [
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-8",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.999501772377027,
+       -8.965523703332916,
+       2.4115260503700933,
+       171.17240172768194,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.05529870243322621,
+     "hessian_largest": 157.927541748485,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.437825112265275e-08,
+     "iterations": 26,
+     "distance_from_nash": [
+      171.6906375844085
+     ],
+     "leader_change_percent": -6.294920687619104,
+     "follower_change_percent": 31.787808213805945
+    },
+    {
+     "leader_cost": 14.125697280838502,
+     "follower_cost": 19.72056947217599,
+     "kernel_norm": 119.7516786371614,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-2"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.417350695459477,
+       23.8028701322361,
+       -5.125846752177033,
+       -117.0744686727664,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.02515953571318248,
+     "hessian_largest": 0.9785681039733267,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.463511905253995e-07,
+     "iterations": 20,
+     "distance_from_nash": [
+      118.83485584100804
+     ],
+     "leader_change_percent": -2.1644638961018443,
+     "follower_change_percent": 3.5228870600509943
+    }
+   ],
+   "starts": 22,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1033,
+   "lyapunov_solves": 3030,
+   "team": {
+    "leader_cost": 14.657121851771159,
+    "follower_cost": 18.17332760350483
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 0.95,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.555764716599928,
+     "follower_cost": 18.480458401975834,
+     "kernel_norm": 7.507067146843378,
+     "follower_kernel_norm": 9.030742118736923,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 11.609888273104321,
+     "follower_cost": 48.91930785171887,
+     "kernel_norm": 44.8402594638914,
+     "unstable_without_follower": 3,
+     "hits": 4,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-3",
+      "random-0.5-4",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.389945090277023,
+       -2.3759069052018744,
+       -17.891490691092386,
+       40.69209982221695,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.32818562618035674,
+     "hessian_largest": 5941.472686666242,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 5.5765258163292895e-06,
+     "iterations": 34,
+     "distance_from_nash": [
+      44.93396457241634
+     ],
+     "leader_change_percent": -14.354604732204836,
+     "follower_change_percent": 164.70830315815473
+    },
+    {
+     "leader_cost": 12.234163410510014,
+     "follower_cost": 29.824555803967293,
+     "kernel_norm": 204.82666378325789,
+     "unstable_without_follower": 3,
+     "hits": 6,
+     "labels": [
+      "random-0.5-1",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.428007284638825,
+       -10.18502315858398,
+       -6.411401961731865,
+       204.33782354841534,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.019374292087041774,
+     "hessian_largest": 142.11224758863625,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 3.306943130347325e-08,
+     "iterations": 22,
+     "distance_from_nash": [
+      204.94663563417888
+     ],
+     "leader_change_percent": -9.749367399918986,
+     "follower_change_percent": 61.384285796604516
+    },
+    {
+     "leader_cost": 12.497265487192747,
+     "follower_cost": 41.412241324452566,
+     "kernel_norm": 226.834594703854,
+     "unstable_without_follower": 2,
+     "hits": 2,
+     "labels": [
+      "regulator",
+      "random-2.0-9"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -0.28496477783828006,
+       13.600911262193774,
+       2.9742154674097994,
+       -226.40676095189485,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.007058182479861772,
+     "hessian_largest": 212.60820073443284,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.6134813552784093e-08,
+     "iterations": 34,
+     "distance_from_nash": [
+      226.71410830069064
+     ],
+     "leader_change_percent": -7.808480388502012,
+     "follower_change_percent": 124.08665642203434
+    },
+    {
+     "leader_cost": 13.225359144595311,
+     "follower_cost": 19.157066520108156,
+     "kernel_norm": 126.52138327003662,
+     "unstable_without_follower": 1,
+     "hits": 10,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0",
+      "withdraw-1",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-2"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.300028413489887,
+       24.759134971138366,
+       -5.305642729123297,
+       -123.80147598984667,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.025052916752720568,
+     "hessian_largest": 0.9602578198418961,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.626347150012677e-08,
+     "iterations": 17,
+     "distance_from_nash": [
+      125.61881505594299
+     ],
+     "leader_change_percent": -2.437380545562387,
+     "follower_change_percent": 3.6612085231607794
+    }
+   ],
+   "starts": 22,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1300,
+   "lyapunov_solves": 3831,
+   "team": {
+    "leader_cost": 13.81330289124953,
+    "follower_cost": 17.524853406968585
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.0,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.670118306435079,
+     "follower_cost": 17.91221912825784,
+     "kernel_norm": 7.484737285112135,
+     "follower_kernel_norm": 9.043917586272316,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.8383937101750965,
+     "follower_cost": 143.56111885779893,
+     "kernel_norm": 48.52734493763062,
+     "unstable_without_follower": 3,
+     "hits": 3,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-3",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.850141054240467,
+       -0.5930277136496979,
+       -23.339413468146507,
+       42.137858909002716,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.19474752401823905,
+     "hessian_largest": 10499.080510914071,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.6813076651747243e-06,
+     "iterations": 41,
+     "distance_from_nash": [
+      48.40920256392554
+     ],
+     "leader_change_percent": -38.13480252829192,
+     "follower_change_percent": 701.4703138112058
+    },
+    {
+     "leader_cost": 8.409552375795634,
+     "follower_cost": 199.95272590264173,
+     "kernel_norm": 26.674030907217713,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.3853928522705448,
+       0.7107094286465251,
+       1.8648308952160813,
+       -26.492095493181033,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18085188914642789,
+     "hessian_largest": 898.3780221583723,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.5674551072482366e-07,
+     "iterations": 32,
+     "distance_from_nash": [
+      28.12378593573872
+     ],
+     "leader_change_percent": -33.6268835664741,
+     "follower_change_percent": 1016.2923168308145
+    },
+    {
+     "leader_cost": 10.052822742643528,
+     "follower_cost": 46.90964822359439,
+     "kernel_norm": 48.455752108218626,
+     "unstable_without_follower": 2,
+     "hits": 2,
+     "labels": [
+      "withdraw-1",
+      "random-2.0-9"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.846239511904532,
+       -7.027713090220848,
+       -27.685683727060304,
+       38.53833263395677,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0565290511464495,
+     "hessian_largest": 2661.771817650737,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.496601286084509e-06,
+     "iterations": 35,
+     "distance_from_nash": [
+      48.75992535104783
+     ],
+     "leader_change_percent": -20.657230662654833,
+     "follower_change_percent": 161.8863016787852
+    },
+    {
+     "leader_cost": 10.473295098195264,
+     "follower_cost": 45.16464983094792,
+     "kernel_norm": 304.5515650549116,
+     "unstable_without_follower": 3,
+     "hits": 7,
+     "labels": [
+      "random-0.5-1",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.570846251365195,
+       -13.147889901723453,
+       -34.298974301547446,
+       302.20673342089094,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.003219329024227951,
+     "hessian_largest": 65.18270596665091,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.9167992191111705e-09,
+     "iterations": 38,
+     "distance_from_nash": [
+      304.65444237994626
+     ],
+     "leader_change_percent": -17.338616381538138,
+     "follower_change_percent": 152.14435747772524
+    },
+    {
+     "leader_cost": 12.325709350468415,
+     "follower_cost": 18.58147811012997,
+     "kernel_norm": 131.3559284303387,
+     "unstable_without_follower": 1,
+     "hits": 10,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "regulator",
+      "withdraw-0",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-3"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.191000883634184,
+       25.536608307532312,
+       -5.412052075622683,
+       -128.58710188169545,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.02559440282990459,
+     "hessian_largest": 0.9489300618025166,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.235024607943493e-07,
+     "iterations": 19,
+     "distance_from_nash": [
+      130.457398263954
+     ],
+     "leader_change_percent": -2.7182773486159193,
+     "follower_change_percent": 3.7363264544722323
+    }
+   ],
+   "starts": 23,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1693,
+   "lyapunov_solves": 5008,
+   "team": {
+    "leader_cost": 12.96948393072788,
+    "follower_cost": 16.87637921043216
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.05,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.695930042832433,
+     "follower_cost": 17.267080930178956,
+     "kernel_norm": 7.497473474348176,
+     "follower_kernel_norm": 9.019779836551596,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.851427864420242,
+     "follower_cost": 143.11711886308544,
+     "kernel_norm": 48.41727972058423,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-0.5-1",
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.827243898865069,
+       -0.5773978794970654,
+       -23.213843297568957,
+       42.08396719808034,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1997941250210733,
+     "hessian_largest": 10899.373311099418,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 5.425986906976805e-07,
+     "iterations": 41,
+     "distance_from_nash": [
+      48.30111243442666
+     ],
+     "leader_change_percent": -38.15791487561941,
+     "follower_change_percent": 728.8437370612484
+    },
+    {
+     "leader_cost": 8.415161257013743,
+     "follower_cost": 199.55408758316847,
+     "kernel_norm": 26.691416936846117,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.387669806544387,
+       0.7090500500893394,
+       1.8577006811669758,
+       -26.509940912743133,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18103390398797195,
+     "hessian_largest": 901.5623202993411,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 9.107195509115559e-07,
+     "iterations": 28,
+     "distance_from_nash": [
+      28.14526611964186
+     ],
+     "leader_change_percent": -33.71764629591217,
+     "follower_change_percent": 1055.6909265097206
+    },
+    {
+     "leader_cost": 10.40994698677373,
+     "follower_cost": 39.666049911293086,
+     "kernel_norm": 45.40367955338188,
+     "unstable_without_follower": 2,
+     "hits": 2,
+     "labels": [
+      "random-2.0-7",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.873076922995237,
+       -8.928299348133358,
+       -27.632031690638293,
+       34.22004129153647,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0500820478110352,
+     "hessian_largest": 1312.2306553989188,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.0424034457094414e-08,
+     "iterations": 30,
+     "distance_from_nash": [
+      45.89778078064612
+     ],
+     "leader_change_percent": -18.005636832799567,
+     "follower_change_percent": 129.72064630777166
+    },
+    {
+     "leader_cost": 10.497013780520945,
+     "follower_cost": 44.51082686937814,
+     "kernel_norm": 313.03782522454753,
+     "unstable_without_follower": 3,
+     "hits": 8,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.5570415637124,
+       -13.549405510512804,
+       -34.54636013864137,
+       310.71276071715215,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0031094235373709533,
+     "hessian_largest": 65.57304982721065,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 8.198310538317783e-09,
+     "iterations": 25,
+     "distance_from_nash": [
+      313.1439221220564
+     ],
+     "leader_change_percent": -17.319851754798385,
+     "follower_change_percent": 157.77852695172857
+    },
+    {
+     "leader_cost": 12.355539265953324,
+     "follower_cost": 17.90339921581984,
+     "kernel_norm": 123.23120064260809,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.270056383937861,
+       25.25890156557885,
+       -5.168240855067246,
+       -120.3407345121567,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.027051023367093103,
+     "hessian_largest": 0.9624018994216743,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.834252462184065e-08,
+     "iterations": 19,
+     "distance_from_nash": [
+      122.27792502442863
+     ],
+     "leader_change_percent": -2.681101547745842,
+     "follower_change_percent": 3.685152621997283
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1905,
+   "lyapunov_solves": 5646,
+   "team": {
+    "leader_cost": 13.06371236458381,
+    "follower_cost": 16.131365227973088
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.1,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.721910584383467,
+     "follower_cost": 16.620531766989785,
+     "kernel_norm": 7.510292390098998,
+     "follower_kernel_norm": 8.99579079393794,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.865355678998924,
+     "follower_cost": 142.75255499941377,
+     "kernel_norm": 48.29940553182897,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.802899907398828,
+       -0.5601096672910701,
+       -23.081408776623302,
+       42.02491848225056,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.2055063670533022,
+     "hessian_largest": 11368.19475267123,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.7066551654472988e-06,
+     "iterations": 28,
+     "distance_from_nash": [
+      48.18526250464643
+     ],
+     "leader_change_percent": -38.17472912713372,
+     "follower_change_percent": 758.8928260582862
+    },
+    {
+     "leader_cost": 8.420793067201249,
+     "follower_cost": 199.1550621718928,
+     "kernel_norm": 26.708788652367623,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.3899382664884943,
+       0.7073907979194283,
+       1.8505526064880382,
+       -26.527771102541855,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18121947728077165,
+     "hessian_largest": 904.8231712742504,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.5449875752294214e-08,
+     "iterations": 25,
+     "distance_from_nash": [
+      28.16676113209213
+     ],
+     "leader_change_percent": -33.80873877907907,
+     "follower_change_percent": 1098.2472339870424
+    },
+    {
+     "leader_cost": 10.520816862397444,
+     "follower_cost": 43.849720676521514,
+     "kernel_norm": 321.5696228239018,
+     "unstable_without_follower": 3,
+     "hits": 6,
+     "labels": [
+      "random-0.5-1",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.54010255424663,
+       -13.956091981125594,
+       -34.7728442927851,
+       319.2650400026183,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0030052442291452525,
+     "hessian_largest": 66.03668780264238,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.4300710132246068e-08,
+     "iterations": 33,
+     "distance_from_nash": [
+      321.67889888145703
+     ],
+     "leader_change_percent": -17.301597172738607,
+     "follower_change_percent": 163.82862649203506
+    },
+    {
+     "leader_cost": 10.692406836627129,
+     "follower_cost": 34.60209696522063,
+     "kernel_norm": 42.46632504629158,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.854257758574564,
+       -9.95306044189094,
+       -26.16686938983549,
+       31.187167997297674,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.05051857118744386,
+     "hessian_largest": 870.0412754128697,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 5.57556942467095e-07,
+     "iterations": 34,
+     "distance_from_nash": [
+      43.09736606072556
+     ],
+     "leader_change_percent": -15.952821978230348,
+     "follower_change_percent": 108.18886814406399
+    },
+    {
+     "leader_cost": 12.38513173814297,
+     "follower_cost": 17.2236993971777,
+     "kernel_norm": 114.80077209058504,
+     "unstable_without_follower": 1,
+     "hits": 8,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.341546392252428,
+       24.93452223432289,
+       -4.903733769134895,
+       -111.77309630683435,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.02892599539336832,
+     "hessian_largest": 0.980180118668341,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 3.3777392040815445e-08,
+     "iterations": 17,
+     "distance_from_nash": [
+      113.78434774998432
+     ],
+     "leader_change_percent": -2.647234815923823,
+     "follower_change_percent": 3.629051336286802
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1340,
+   "lyapunov_solves": 3953,
+   "team": {
+    "leader_cost": 13.169715018160039,
+    "follower_cost": 15.369580974367722
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.15,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.74806165095975,
+     "follower_cost": 15.972557870945533,
+     "kernel_norm": 7.523194871256168,
+     "follower_kernel_norm": 8.971953899717592,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.880302201506287,
+     "follower_cost": 142.48604283796442,
+     "kernel_norm": 48.17272673044526,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.776938273369271,
+       -0.5409171236563021,
+       -22.941389629555317,
+       41.959964673032125,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.2119999928118945,
+     "hessian_largest": 11918.505929851384,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 3.9114601814840876e-07,
+     "iterations": 22,
+     "distance_from_nash": [
+      48.06065762588999
+     ],
+     "leader_change_percent": -38.18431054643503,
+     "follower_change_percent": 792.0677826883943
+    },
+    {
+     "leader_cost": 8.42644797607198,
+     "follower_cost": 198.75565742621112,
+     "kernel_norm": 26.72614873073906,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.3921987885082734,
+       0.7057314566594359,
+       1.8433871735268228,
+       -26.54558866880527,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1814086107501751,
+     "hessian_largest": 908.1488615869551,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.187666407308004e-08,
+     "iterations": 23,
+     "distance_from_nash": [
+      28.18827401322047
+     ],
+     "leader_change_percent": -33.90016296761801,
+     "follower_change_percent": 1144.3570969165335
+    },
+    {
+     "leader_cost": 10.544723609934621,
+     "follower_cost": 43.181411474832096,
+     "kernel_norm": 330.1532258900777,
+     "unstable_without_follower": 3,
+     "hits": 8,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.52007143140906,
+       -14.368286834792764,
+       -34.977977297890725,
+       327.8698741665811,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0029065274060128695,
+     "hessian_largest": 66.57341951578024,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.2994078630110155e-08,
+     "iterations": 31,
+     "distance_from_nash": [
+      330.26564473037024
+     ],
+     "leader_change_percent": -17.283710271821977,
+     "follower_change_percent": 170.3475036605134
+    },
+    {
+     "leader_cost": 10.942638583974587,
+     "follower_cost": 30.48397301740798,
+     "kernel_norm": 39.7911743742714,
+     "unstable_without_follower": 2,
+     "hits": 3,
+     "labels": [
+      "random-0.5-4",
+      "random-2.0-9",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.8413067947596,
+       -10.737794485313348,
+       -24.25038834368477,
+       28.86438141023121,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0529607259022879,
+     "hessian_largest": 608.8085137105891,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.417199557450213e-07,
+     "iterations": 36,
+     "distance_from_nash": [
+      40.548433610014214
+     ],
+     "leader_change_percent": -14.162333979999543,
+     "follower_change_percent": 90.85216822321904
+    },
+    {
+     "leader_cost": 12.414421839396313,
+     "follower_cost": 16.542681879192124,
+     "kernel_norm": 106.32833417194779,
+     "unstable_without_follower": 1,
+     "hits": 8,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.404592001651631,
+       24.569944654370882,
+       -4.6420496565389575,
+       -103.1477825439847,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.031318019176479535,
+     "hessian_largest": 1.0014951682086781,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.776691369857153e-10,
+     "iterations": 20,
+     "distance_from_nash": [
+      105.24028600438011
+     ],
+     "leader_change_percent": -2.617180718908104,
+     "follower_change_percent": 3.569397042434012
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1592,
+   "lyapunov_solves": 4709,
+   "team": {
+    "leader_cost": 13.290154788514949,
+    "follower_cost": 14.58771112608812
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.2,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.774384988497031,
+     "follower_cost": 15.323145254104286,
+     "kernel_norm": 7.53618176939117,
+     "follower_kernel_norm": 8.948272662017239,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.8964154198552645,
+     "follower_cost": 142.33986160771246,
+     "kernel_norm": 48.0361526263063,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.749172923903609,
+       -0.5195530403039834,
+       -22.793024934233955,
+       41.888268629946346,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.21940803248878116,
+     "hessian_largest": 12566.053218337127,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.3890928065589554e-07,
+     "iterations": 30,
+     "distance_from_nash": [
+      47.92620780466516
+     ],
+     "leader_change_percent": -38.18555314431371,
+     "follower_change_percent": 828.9206572624958
+    },
+    {
+     "leader_cost": 8.432126155243255,
+     "follower_cost": 198.35587291351874,
+     "kernel_norm": 26.743500132724034,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.3944512023239444,
+       0.7040721514225429,
+       1.836206001505402,
+       -26.5633964830239,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1816012894104734,
+     "hessian_largest": 911.5288376723693,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.3479158448043325e-06,
+     "iterations": 27,
+     "distance_from_nash": [
+      28.209807865427937
+     ],
+     "leader_change_percent": -33.99192084130748,
+     "follower_change_percent": 1194.4853659230916
+    },
+    {
+     "leader_cost": 10.568753282355468,
+     "follower_cost": 42.505963718183416,
+     "kernel_norm": 338.7942559768388,
+     "unstable_without_follower": 3,
+     "hits": 4,
+     "labels": [
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.49697834831612,
+       -14.78630812924889,
+       -35.16121853754172,
+       336.5329152470976,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0028129960234919123,
+     "hessian_largest": 67.1839174656343,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.847447464033647e-06,
+     "iterations": 29,
+     "distance_from_nash": [
+      338.9097848652288
+     ],
+     "leader_change_percent": -17.266050053506856,
+     "follower_change_percent": 177.39712058657307
+    },
+    {
+     "leader_cost": 11.16952849102124,
+     "follower_cost": 27.04514548448774,
+     "kernel_norm": 37.54252186693608,
+     "unstable_without_follower": 2,
+     "hits": 7,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-9",
+      "random-2.0-11",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.839227255375542,
+       -11.417173707755483,
+       -22.102221031499216,
+       27.272804928726938,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.056627946328017494,
+     "hessian_largest": 432.3560715640558,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.7290647404303267e-06,
+     "iterations": 33,
+     "distance_from_nash": [
+      38.420534938454374
+     ],
+     "leader_change_percent": -12.563082284751237,
+     "follower_change_percent": 76.49865635283807
+    },
+    {
+     "leader_cost": 12.443356814509679,
+     "follower_cost": 15.860716088108548,
+     "kernel_norm": 98.06323746274337,
+     "unstable_without_follower": 1,
+     "hits": 8,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.458916275804084,
+       24.175786801380685,
+       -4.402548202977284,
+       -94.71446480908392,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.034293007049632694,
+     "hessian_largest": 1.0253753019800307,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.680199529981687e-08,
+     "iterations": 20,
+     "distance_from_nash": [
+      96.89531275524033
+     ],
+     "leader_change_percent": -2.5913433350054333,
+     "follower_change_percent": 3.50822775017599
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1723,
+   "lyapunov_solves": 5102,
+   "team": {
+    "leader_cost": 13.428502274882563,
+    "follower_cost": 13.781480389837094
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.25,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.800882369532097,
+     "follower_cost": 14.67227970392029,
+     "kernel_norm": 7.549253949015593,
+     "follower_kernel_norm": 8.924750656989731,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.913870060252443,
+     "follower_cost": 142.3400238938749,
+     "kernel_norm": 47.88853326246078,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.719408577737807,
+       -0.49574203229307273,
+       -22.63554823310956,
+       41.808924640257146,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.22787853469716807,
+     "hessian_largest": 13329.869494796512,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 5.316938738174857e-06,
+     "iterations": 30,
+     "distance_from_nash": [
+      47.78076445857767
+     ],
+     "leader_change_percent": -38.17715191971009,
+     "follower_change_percent": 870.128887713632
+    },
+    {
+     "leader_cost": 8.437827778258434,
+     "follower_cost": 197.95570004721583,
+     "kernel_norm": 26.76082996679159,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.3966951590989694,
+       0.7024127020078158,
+       1.8290036991044327,
+       -26.58118196564259,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18179772901274568,
+     "hessian_largest": 914.9536048849558,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 3.086333394182139e-09,
+     "iterations": 23,
+     "distance_from_nash": [
+      28.231350777199115
+     ],
+     "leader_change_percent": -34.08401440871254,
+     "follower_change_percent": 1249.181613504301
+    },
+    {
+     "leader_cost": 10.59292530649073,
+     "follower_cost": 41.823338389708965,
+     "kernel_norm": 347.49633454006505,
+     "unstable_without_follower": 3,
+     "hits": 4,
+     "labels": [
+      "random-0.5-1",
+      "random-2.0-9",
+      "random-2.0-10",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.470826741652127,
+       -15.210400982611313,
+       -35.32171635953521,
+       345.2578278163414,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.002724415099074249,
+     "hessian_largest": 67.87031655906014,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 8.998352151143469e-08,
+     "iterations": 32,
+     "distance_from_nash": [
+      347.6149441292765
+     ],
+     "leader_change_percent": -17.248475529285503,
+     "follower_change_percent": 185.05003471637863
+    },
+    {
+     "leader_cost": 11.376222029687455,
+     "follower_cost": 24.142448812050343,
+     "kernel_norm": 35.91380399814859,
+     "unstable_without_follower": 2,
+     "hits": 6,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.846437294057883,
+       -12.062031441145255,
+       -19.825044037626764,
+       26.54058477906901,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.061343758083384194,
+     "hessian_largest": 306.82148208494357,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 3.083108383864394e-09,
+     "iterations": 33,
+     "distance_from_nash": [
+      36.90502712129034
+     ],
+     "leader_change_percent": -11.129391699087359,
+     "follower_change_percent": 64.54463313972754
+    },
+    {
+     "leader_cost": 12.47189946050152,
+     "follower_cost": 15.17815680188872,
+     "kernel_norm": 90.20584816979847,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.5048131756199625,
+       23.764707405939337,
+       -4.19857664977871,
+       -86.67406235783021,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.03788108499974112,
+     "hessian_largest": 1.0508117934648107,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.1462531512742355e-07,
+     "iterations": 20,
+     "distance_from_nash": [
+      88.95023623816107
+     ],
+     "leader_change_percent": -2.5700018134187577,
+     "follower_change_percent": 3.447842517841752
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1363,
+   "lyapunov_solves": 4022,
+   "team": {
+    "leader_cost": 13.58934882893042,
+    "follower_cost": 12.94529273899955
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.3,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.827555593747531,
+     "follower_cost": 14.019946778726267,
+     "kernel_norm": 7.562412287846278,
+     "follower_kernel_norm": 8.901391530012397,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.932871297153755,
+     "follower_cost": 142.5159141437019,
+     "kernel_norm": 47.72872298929594,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.687451163129691,
+       -0.469222549543218,
+       -22.468242259848882,
+       41.720999717261115,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.2375686603466897,
+     "hessian_largest": 14232.771460380334,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.8186307991270586e-08,
+     "iterations": 27,
+     "distance_from_nash": [
+      47.623184739789366
+     ],
+     "leader_change_percent": -38.157576171250945,
+     "follower_change_percent": 916.5225046357107
+    },
+    {
+     "leader_cost": 8.443553020611432,
+     "follower_cost": 197.55514562390837,
+     "kernel_norm": 26.778150564823125,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.398930895794913,
+       0.7007532848759594,
+       1.821785589225082,
+       -26.598957128620004,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18199778563130517,
+     "hessian_largest": 918.4140409948471,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.978002743481715e-08,
+     "iterations": 22,
+     "distance_from_nash": [
+      28.252914828039156
+     ],
+     "leader_change_percent": -34.17644570780867,
+     "follower_change_percent": 1309.100538981194
+    },
+    {
+     "leader_cost": 10.61725943630367,
+     "follower_cost": 41.13357409636693,
+     "kernel_norm": 356.2644953188971,
+     "unstable_without_follower": 3,
+     "hits": 3,
+     "labels": [
+      "random-0.5-2",
+      "random-2.0-9",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.441630874164707,
+       -15.6408762163971,
+       -35.458780401004454,
+       354.04966795164415,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0026404898854516285,
+     "hessian_largest": 68.6347905420975,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.717643279624663e-09,
+     "iterations": 52,
+     "distance_from_nash": [
+      356.3861593726746
+     ],
+     "leader_change_percent": -17.23084449948683,
+     "follower_change_percent": 193.39322570598213
+    },
+    {
+     "leader_cost": 11.563955399074992,
+     "follower_cost": 21.678518382830358,
+     "kernel_norm": 35.16245913530667,
+     "unstable_without_follower": 2,
+     "hits": 8,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.85863102249746,
+       -12.728007045127054,
+       -17.48088807786818,
+       26.865853822419066,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.06724035675324948,
+     "hessian_largest": 215.81918901901128,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.394276750350058e-08,
+     "iterations": 31,
+     "distance_from_nash": [
+      36.25199366524083
+     ],
+     "leader_change_percent": -9.850670187611192,
+     "follower_change_percent": 54.626253044877
+    },
+    {
+     "leader_cost": 12.500028478100734,
+     "follower_cost": 14.495286545498947,
+     "kernel_norm": 82.89111698726227,
+     "unstable_without_follower": 1,
+     "hits": 8,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.5429984671376635,
+       23.349207828765902,
+       -4.037318653217488,
+       -79.16211845520881,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.04207833873741071,
+     "hessian_largest": 1.0769033663740748,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.353973904525956e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      81.54057357612544
+     ],
+     "leader_change_percent": -2.5533088767624736,
+     "follower_change_percent": 3.390453432347952
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 951,
+   "lyapunov_solves": 2786,
+   "team": {
+    "leader_cost": 13.77887088658174,
+    "follower_cost": 12.07170021762219
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.35,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.854406488530257,
+     "follower_cost": 13.366131803114357,
+     "kernel_norm": 7.575657677075961,
+     "follower_kernel_norm": 8.878198996896929,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.95365788259048,
+     "follower_cost": 142.89931549225395,
+     "kernel_norm": 47.555677376152836,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.653123555348761,
+       -0.4397785602703959,
+       -22.290514880403403,
+       41.62360130931893,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.24863438892841763,
+     "hessian_largest": 15301.805978597076,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.2440237114188266e-09,
+     "iterations": 27,
+     "distance_from_nash": [
+      47.45242942204887
+     ],
+     "leader_change_percent": -38.12504770494556,
+     "follower_change_percent": 969.1149660738637
+    },
+    {
+     "leader_cost": 8.449302059784438,
+     "follower_cost": 197.15420497007582,
+     "kernel_norm": 26.79545756327904,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4011582218449417,
+       0.6990938602472485,
+       1.8145498689173096,
+       -26.616717712124668,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18220155515562872,
+     "hessian_largest": 921.901978108045,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.915679363800761e-08,
+     "iterations": 23,
+     "distance_from_nash": [
+      28.274496215928348
+     ],
+     "leader_change_percent": -34.269216806520085,
+     "follower_change_percent": 1375.028137341412
+    },
+    {
+     "leader_cost": 10.641775903123698,
+     "follower_cost": 40.43661278626609,
+     "kernel_norm": 365.10188191639793,
+     "unstable_without_follower": 3,
+     "hits": 4,
+     "labels": [
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.409379244999752,
+       -16.077975339255044,
+       -35.571418129512274,
+       362.9116138136872,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.002560979625339192,
+     "hessian_largest": 69.48099953468174,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.8613034913038232e-09,
+     "iterations": 30,
+     "distance_from_nash": [
+      365.2265771587043
+     ],
+     "leader_change_percent": -17.21301242014439,
+     "follower_change_percent": 202.5304058190135
+    },
+    {
+     "leader_cost": 11.733257167771173,
+     "follower_cost": 19.583246040055233,
+     "kernel_norm": 35.643552159143006,
+     "unstable_without_follower": 2,
+     "hits": 7,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.870832112147459,
+       -13.475640424205006,
+       -15.118641380916195,
+       28.514702778759794,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0747285178042021,
+     "hessian_largest": 149.91540787129586,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.71991531941813e-08,
+     "iterations": 34,
+     "distance_from_nash": [
+      36.805170031531716
+     ],
+     "leader_change_percent": -8.721906544339207,
+     "follower_change_percent": 46.51393782823739
+    },
+    {
+     "leader_cost": 12.52773652155911,
+     "follower_cost": 13.81228718865014,
+     "kernel_norm": 76.18925364272458,
+     "unstable_without_follower": 1,
+     "hits": 8,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.574429739876941,
+       22.9399141710915,
+       -3.9208155727957026,
+       -72.24933762532304,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.04685261053091526,
+     "hessian_largest": 1.102947333491539,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 2.0369154095221477e-07,
+     "iterations": 22,
+     "distance_from_nash": [
+      74.73713376558939
+     ],
+     "leader_change_percent": -2.5413072728221944,
+     "follower_change_percent": 3.3379544067628304
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1153,
+   "lyapunov_solves": 3392,
+   "team": {
+    "leader_cost": 14.005535292757035,
+    "follower_cost": 11.150601989136536
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.4,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.881436909548057,
+     "follower_cost": 12.710819863196148,
+     "kernel_norm": 7.5889910216532686,
+     "follower_kernel_norm": 8.855176845110933,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 7.976504078403606,
+     "follower_cost": 143.5224739656801,
+     "kernel_norm": 47.36857989500061,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.616285700011897,
+       -0.4072812782016746,
+       -22.101989210673825,
+       41.51597151815891,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.26121641862737294,
+     "hessian_largest": 16568.621574831595,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 9.280919976261706e-06,
+     "iterations": 27,
+     "distance_from_nash": [
+      47.267690933946916
+     ],
+     "leader_change_percent": -38.07752866071011,
+     "follower_change_percent": 1029.1362438487993
+    },
+    {
+     "leader_cost": 8.455075075270956,
+     "follower_cost": 196.75288209467544,
+     "kernel_norm": 26.812750899681653,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4033772451608364,
+       0.6974343460325897,
+       1.807296661320538,
+       -26.634463627728195,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1824090645118534,
+     "hessian_largest": 925.4097298955544,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.9724139568480412e-08,
+     "iterations": 19,
+     "distance_from_nash": [
+      28.296095294511787
+     ],
+     "leader_change_percent": -34.3623298034101,
+     "follower_change_percent": 1447.9165326256282
+    },
+    {
+     "leader_cost": 10.666495561312802,
+     "follower_cost": 39.732392476548696,
+     "kernel_norm": 374.0116192517725,
+     "unstable_without_follower": 3,
+     "hits": 5,
+     "labels": [
+      "random-0.5-1",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-9",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.37405550273581,
+       -16.521947711614647,
+       -35.65858005883993,
+       371.84681986238894,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0024856395936605703,
+     "hessian_largest": 70.41335680689646,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.162341363777298e-08,
+     "iterations": 42,
+     "distance_from_nash": [
+      374.13932521404064
+     ],
+     "leader_change_percent": -17.19483132035901,
+     "follower_change_percent": 212.58717300835028
+    },
+    {
+     "leader_cost": 11.884595118227335,
+     "follower_cost": 17.803950208107953,
+     "kernel_norm": 37.84325283922206,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-8",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.8805065774335485,
+       -14.386292157654099,
+       -12.77479885154151,
+       31.852935923529184,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0842749586758889,
+     "hessian_largest": 103.03352094073917,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.165423641395129e-08,
+     "iterations": 31,
+     "distance_from_nash": [
+      39.039248080060105
+     ],
+     "leader_change_percent": -7.738591574219779,
+     "follower_change_percent": 40.06925123420899
+    },
+    {
+     "leader_cost": 12.555027082336236,
+     "follower_cost": 13.129243325193936,
+     "kernel_norm": 70.11838228579232,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.600139587873574,
+       22.544874954533196,
+       -3.8475229405066576,
+       -65.95415735420957,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.05215021467218309,
+     "hessian_largest": 1.1284678863210402,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 3.372505867863462e-08,
+     "iterations": 19,
+     "distance_from_nash": [
+      68.55861187669315
+     ],
+     "leader_change_percent": -2.533955097586025,
+     "follower_change_percent": 3.291868396383483
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1379,
+   "lyapunov_solves": 4070,
+   "team": {
+    "leader_cost": 14.281199942598068,
+    "follower_cost": 10.168003755743962
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.45,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.908648741333634,
+     "follower_cost": 12.05399580175337,
+     "kernel_norm": 7.602413240566611,
+     "follower_kernel_norm": 8.832328935009876,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.001719824142219,
+     "follower_cost": 144.4155123081117,
+     "kernel_norm": 47.166977264437016,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.576855761782218,
+       -0.3717310000374065,
+       -21.902589307967375,
+       41.397594395644774,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.27542553087498023,
+     "hessian_largest": 18069.809077169622,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 2.035678930719776e-05,
+     "iterations": 27,
+     "distance_from_nash": [
+      47.068529951120084
+     ],
+     "leader_change_percent": -38.01272321772437,
+     "follower_change_percent": 1098.0716990718138
+    },
+    {
+     "leader_cost": 8.460872248606613,
+     "follower_cost": 196.3511702860024,
+     "kernel_norm": 26.830029426448494,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.405587600673234,
+       0.6957748549266191,
+       1.8000256427377566,
+       -26.652193762546407,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18262037280682342,
+     "hessian_largest": 928.9302558927171,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.688226680504121e-08,
+     "iterations": 19,
+     "distance_from_nash": [
+      28.317711261293827
+     ],
+     "leader_change_percent": -34.455786828292815,
+     "follower_change_percent": 1528.9301366559398
+    },
+    {
+     "leader_cost": 10.691440033362252,
+     "follower_cost": 39.020828700726156,
+     "kernel_norm": 382.9965805160728,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-0.5-1",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.335634224447803,
+       -16.973041946110417,
+       -35.71911226263761,
+       380.85818719747317,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0024142364406292043,
+     "hessian_largest": 71.43721987115,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.262833743578006e-08,
+     "iterations": 37,
+     "distance_from_nash": [
+      383.12727945233405
+     ],
+     "leader_change_percent": -17.176148738727825,
+     "follower_change_percent": 223.71695944219758
+    },
+    {
+     "leader_cost": 12.018781653025076,
+     "follower_cost": 16.291591045440473,
+     "kernel_norm": 42.55260799688183,
+     "unstable_without_follower": 2,
+     "hits": 8,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.892582652468867,
+       -15.580416445882483,
+       -10.415943257393797,
+       37.57626246910148,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.09543964488821316,
+     "hessian_largest": 70.60054097624993,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.6026774930211098e-07,
+     "iterations": 30,
+     "distance_from_nash": [
+      43.7364913238204
+     ],
+     "leader_change_percent": -6.893572721203524,
+     "follower_change_percent": 35.15510801049644
+    },
+    {
+     "leader_cost": 12.581911197770618,
+     "follower_cost": 12.446155928774171,
+     "kernel_norm": 64.659786116698,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.6211161063713435,
+       22.169376867532954,
+       -3.813790632210708,
+       -60.25796621594557,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0579048263060183,
+     "hessian_largest": 1.1532078923613815,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.4408265587928823e-07,
+     "iterations": 21,
+     "distance_from_nash": [
+      62.98679174772189
+     ],
+     "leader_change_percent": -2.531152176422612,
+     "follower_change_percent": 3.2533620674047192
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1245,
+   "lyapunov_solves": 3668,
+   "team": {
+    "leader_cost": 14.622884849231532,
+    "follower_cost": 9.104036474388012
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.5,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.936043897894784,
+     "follower_cost": 11.395644213263273,
+     "kernel_norm": 7.615925267140102,
+     "follower_kernel_norm": 8.809659201081754,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.029648913237558,
+     "follower_cost": 145.6035519350885,
+     "kernel_norm": 46.95088775783428,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.5348265765749165,
+       -0.3332884737366376,
+       -21.69259625862191,
+       41.26828979215991,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.2913327445800853,
+     "hessian_largest": 19847.412791560142,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 6.529110603753189e-07,
+     "iterations": 31,
+     "distance_from_nash": [
+      46.85498459527983
+     ],
+     "leader_change_percent": -37.9280947357924,
+     "follower_change_percent": 1177.7123364874976
+    },
+    {
+     "leader_cost": 8.466693763400082,
+     "follower_cost": 195.94905869594535,
+     "kernel_norm": 26.847296711603448,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4077889387130793,
+       0.6941156225976305,
+       1.792737991786622,
+       -26.66991164482468,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18283548759482385,
+     "hessian_largest": 932.4568799099675,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.4654256775130898e-06,
+     "iterations": 23,
+     "distance_from_nash": [
+      28.339347771868233
+     ],
+     "leader_change_percent": -34.549590042919114,
+     "follower_change_percent": 1619.5083931093802
+    },
+    {
+     "leader_cost": 10.716631857913697,
+     "follower_cost": 38.3018181744839,
+     "kernel_norm": 392.0593735430269,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.294084686060375,
+       -17.43150511021346,
+       -35.751754420156054,
+       389.94834943572283,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.002346546803124423,
+     "hessian_largest": 72.55897014813212,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 3.64922108167914e-07,
+     "iterations": 28,
+     "distance_from_nash": [
+      392.1930502973748
+     ],
+     "leader_change_percent": -17.156806652011092,
+     "follower_change_percent": 236.10928401840422
+    },
+    {
+     "leader_cost": 12.13665317535911,
+     "follower_cost": 14.971893210605169,
+     "kernel_norm": 52.4019680708991,
+     "unstable_without_follower": 2,
+     "hits": 9,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.93229288955815,
+       -17.299601068924833,
+       -7.630871204725246,
+       48.37771367592582,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.101934578190214,
+     "hessian_largest": 47.61147326372203,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.251088738137315e-08,
+     "iterations": 26,
+     "distance_from_nash": [
+      53.502394192495345
+     ],
+     "leader_change_percent": -6.179560991330339,
+     "follower_change_percent": 31.382596107901794
+    },
+    {
+     "leader_cost": 12.608404586536475,
+     "follower_cost": 11.76296993501295,
+     "kernel_norm": 59.773299877823064,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.638243574626537,
+       21.81637069029856,
+       -3.8149966893671765,
+       -55.1205303919664,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.06404384608604682,
+     "hessian_largest": 1.1771023565402663,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.0441276534842058e-07,
+     "iterations": 18,
+     "distance_from_nash": [
+      57.981939050637806
+     ],
+     "leader_change_percent": -2.532762828762737,
+     "follower_change_percent": 3.2233870668070814
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1311,
+   "lyapunov_solves": 3866,
+   "team": {
+    "leader_cost": 15.055724510531359,
+    "follower_cost": 7.929678556341346
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.55,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.963624323326208,
+     "follower_cost": 10.735749438808552,
+     "kernel_norm": 7.629528049330879,
+     "follower_kernel_norm": 8.787171653199257,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.060665578948685,
+     "follower_cost": 147.1042451165902,
+     "kernel_norm": 46.72084782827803,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.490271813477875,
+       -0.2922828930216366,
+       -21.472648077307518,
+       41.12826877545165,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3089694967351601,
+     "hessian_largest": 21949.80255360606,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.5066033960701743e-06,
+     "iterations": 28,
+     "distance_from_nash": [
+      46.62761711354884
+     ],
+     "leader_change_percent": -37.82089500661742,
+     "follower_change_percent": 1270.2280027589368
+    },
+    {
+     "leader_cost": 8.47253980536862,
+     "follower_cost": 195.5465917481512,
+     "kernel_norm": 26.864541927133374,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.409982769817884,
+       0.6924556309899802,
+       1.7854304067108184,
+       -26.68760647689842,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18305449394562337,
+     "hessian_largest": 935.9829876230224,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.1008017287510985e-08,
+     "iterations": 21,
+     "distance_from_nash": [
+      28.36099545617416
+     ],
+     "leader_change_percent": -34.64374164157563,
+     "follower_change_percent": 1721.452641594557
+    },
+    {
+     "leader_cost": 10.742094644018893,
+     "follower_cost": 37.57522994440481,
+     "kernel_norm": 401.2023377949678,
+     "unstable_without_follower": 3,
+     "hits": 3,
+     "labels": [
+      "random-0.5-0",
+      "random-2.0-7",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.24935791876093,
+       -17.897583195098296,
+       -35.75512596071456,
+       399.1196705618298,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0022823590008644906,
+     "hessian_largest": 73.78621875137114,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.276326981826706e-08,
+     "iterations": 28,
+     "distance_from_nash": [
+      401.3389799021296
+     ],
+     "leader_change_percent": -17.13664037077954,
+     "follower_change_percent": 250.00099581846135
+    },
+    {
+     "leader_cost": 12.235858673986353,
+     "follower_cost": 13.763666432079873,
+     "kernel_norm": 81.39499717096322,
+     "unstable_without_follower": 2,
+     "hits": 7,
+     "labels": [
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-6",
+      "random-2.0-8",
+      "random-2.0-9",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.10211146387485,
+       -20.002742541941334,
+       -2.1852325007661206,
+       78.54820575248179,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0786650454708385,
+     "hessian_largest": 28.987699865779728,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.4784757880760636e-08,
+     "iterations": 28,
+     "distance_from_nash": [
+      82.23775511013383
+     ],
+     "leader_change_percent": -5.613905734913525,
+     "follower_change_percent": 28.204057951704183
+    },
+    {
+     "leader_cost": 12.634525446245274,
+     "follower_cost": 11.079591892532546,
+     "kernel_norm": 55.40793815032656,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.652276297883977,
+       21.486960545566088,
+       -3.846281117536261,
+       -50.49062762736461,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.07049539278203813,
+     "hessian_largest": 1.2002501118329563,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.104709019675686e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      53.49342420016474
+     ],
+     "leader_change_percent": -2.5386332469444315,
+     "follower_change_percent": 3.202780166245696
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 745,
+   "lyapunov_solves": 2168,
+   "team": {
+    "leader_cost": 15.618096143340871,
+    "follower_cost": 6.601105891132665
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.6,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 12.991391992450541,
+     "follower_cost": 10.074295560850253,
+     "kernel_norm": 7.643222550039862,
+     "follower_kernel_norm": 8.764870377884487,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.09517059539636,
+     "follower_cost": 148.92665455038957,
+     "kernel_norm": 46.47786434420961,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.443337002476592,
+       -0.24918876802685358,
+       -21.24367385857653,
+       40.97811833435671,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3283393490331696,
+     "hessian_largest": 24433.391526617015,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.1174496332878228e-08,
+     "iterations": 21,
+     "distance_from_nash": [
+      46.387465209196904
+     ],
+     "leader_change_percent": -37.68819692223464,
+     "follower_change_percent": 1378.2835549230244
+    },
+    {
+     "leader_cost": 8.478410562361717,
+     "follower_cost": 195.14372103235917,
+     "kernel_norm": 26.881775609812102,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4121673627246043,
+       0.6907959478897027,
+       1.7781062466523145,
+       -26.705288758680187,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18327738274802324,
+     "hessian_largest": 939.5028229427467,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.8895969452229305e-08,
+     "iterations": 21,
+     "distance_from_nash": [
+      28.382664150661036
+     ],
+     "leader_change_percent": -34.738243851862634,
+     "follower_change_percent": 1837.0458197663736
+    },
+    {
+     "leader_cost": 10.767853234872018,
+     "follower_cost": 36.84091802598065,
+     "kernel_norm": 410.4279013797379,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.201412619921138,
+       -18.37153883272678,
+       -35.727740705400294,
+       408.37460029612384,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.002221469450552452,
+     "hessian_largest": 75.12767243686902,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.0106822612341244e-06,
+     "iterations": 35,
+     "distance_from_nash": [
+      410.5674988280744
+     ],
+     "leader_change_percent": -17.11547737817972,
+     "follower_change_percent": 265.6922491846302
+    },
+    {
+     "leader_cost": 12.33822053748042,
+     "follower_cost": 13.041293633269303,
+     "kernel_norm": 85.51395382024874,
+     "unstable_without_follower": 2,
+     "hits": 9,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-6",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.085202678953628,
+       -21.58785459360954,
+       -1.5322464510330978,
+       82.42604537297814,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.11460306481960751,
+     "hessian_largest": 28.823683343176334,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.320138281004772e-07,
+     "iterations": 30,
+     "distance_from_nash": [
+      86.3972728995115
+     ],
+     "leader_change_percent": -5.0277249377871644,
+     "follower_change_percent": 29.451171593070086
+    },
+    {
+     "leader_cost": 12.660292913752036,
+     "follower_cost": 10.395910477294446,
+     "kernel_norm": 51.509731806754935,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-7",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.663838133818243,
+       21.1809116252128,
+       -3.9029730747449594,
+       -46.31394515729396,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.07719240640061448,
+     "hessian_largest": 1.2229166522762698,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.7706352228399807e-07,
+     "iterations": 22,
+     "distance_from_nash": [
+      49.46758152934509
+     ],
+     "leader_change_percent": -2.5486035591175393,
+     "follower_change_percent": 3.1924308206126324
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1397,
+   "lyapunov_solves": 4124,
+   "team": {
+    "leader_cost": 16.370970209129393,
+    "follower_cost": 5.049469651863267
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.65,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.019348911466182,
+     "follower_cost": 9.41126639788108,
+     "kernel_norm": 7.657009747427007,
+     "follower_kernel_norm": 8.742759539580376,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.133588422974423,
+     "follower_cost": 151.07169051461798,
+     "kernel_norm": 46.22329200295453,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.39421905970656,
+       -0.20457754737070008,
+       -21.00678035390287,
+       40.818726725809206,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3494369359099382,
+     "hessian_largest": 27365.392036329686,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.69151707960931e-08,
+     "iterations": 27,
+     "distance_from_nash": [
+      46.13591765637825
+     ],
+     "leader_change_percent": -37.52691875542911,
+     "follower_change_percent": 1505.221700542143
+    },
+    {
+     "leader_cost": 8.484306224395251,
+     "follower_cost": 194.74046287002346,
+     "kernel_norm": 26.898995291417275,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4143430831523065,
+       0.6891362676567986,
+       1.7707650461479782,
+       -26.72295600266677,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1835041950015346,
+     "hessian_largest": 943.010505879718,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.8107544074800824e-06,
+     "iterations": 24,
+     "distance_from_nash": [
+      28.40435205407802
+     ],
+     "leader_change_percent": -34.83309893536154,
+     "follower_change_percent": 1969.2269736819765
+    },
+    {
+     "leader_cost": 10.793933884406718,
+     "follower_cost": 36.09872223994399,
+     "kernel_norm": 419.73811621785416,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-2.0-6",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.150184461689989,
+       -18.85362687379086,
+       -35.66800922827754,
+       417.7152074927949,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0021636862366487806,
+     "hessian_largest": 76.59368410040469,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.9891073450677546e-07,
+     "iterations": 35,
+     "distance_from_nash": [
+      419.88066160179955
+     ],
+     "leader_change_percent": -17.09313608685557,
+     "follower_change_percent": 283.5692319587459
+    },
+    {
+     "leader_cost": 12.456823111865345,
+     "follower_cost": 12.361149705257212,
+     "kernel_norm": 85.80418958416135,
+     "unstable_without_follower": 2,
+     "hits": 8,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.039250308442323,
+       -23.40396215904302,
+       -1.5788454574737467,
+       82.23484485039961,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.10955541715278098,
+     "hessian_largest": 28.760722183066434,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.5693546558949246e-08,
+     "iterations": 29,
+     "distance_from_nash": [
+      86.77827518872779
+     ],
+     "leader_change_percent": -4.3206907152278395,
+     "follower_change_percent": 31.344169664990982
+    },
+    {
+     "leader_cost": 12.685726080025013,
+     "follower_cost": 9.711806864316774,
+     "kernel_norm": 48.02603311284172,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-7",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.67343197815266,
+       20.89708534965279,
+       -3.980798756113909,
+       -42.53739798508352,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.08407616982425951,
+     "hessian_largest": 1.2455748847481132,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.1800452651751533e-08,
+     "iterations": 13,
+     "distance_from_nash": [
+      45.85202452859466
+     ],
+     "leader_change_percent": -2.562515481456571,
+     "follower_change_percent": 3.1934115317717415
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1289,
+   "lyapunov_solves": 3800,
+   "team": {
+    "leader_cost": 17.41598055880019,
+    "follower_cost": 3.1612962246510166
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.7,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.04749711861803,
+     "follower_cost": 8.746645498935376,
+     "kernel_norm": 7.670890635235985,
+     "follower_kernel_norm": 8.720843381931637,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.176366830071336,
+     "follower_cost": 153.534005029488,
+     "kernel_norm": 45.95866626562447,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.343139350131541,
+       -0.15905698626208986,
+       -20.76312148188403,
+       40.65116669917079,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3722669618755376,
+     "hessian_largest": 30827.92165582959,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.3362518210460136e-05,
+     "iterations": 29,
+     "distance_from_nash": [
+      45.87454508071287
+     ],
+     "leader_change_percent": -37.333829195454435,
+     "follower_change_percent": 1655.3472934072363
+    },
+    {
+     "leader_cost": 8.490226983694308,
+     "follower_cost": 194.33681507502243,
+     "kernel_norm": 26.916196530055583,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4165103177820755,
+       0.6874763894953315,
+       1.7634047736505047,
+       -26.74060383287524,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18373500728028797,
+     "hessian_largest": 946.5002355622835,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.739230505866965e-07,
+     "iterations": 24,
+     "distance_from_nash": [
+      28.42605549432149
+     ],
+     "leader_change_percent": -34.928309188286846,
+     "follower_change_percent": 2121.8439640508664
+    },
+    {
+     "leader_cost": 10.82036445033336,
+     "follower_cost": 35.34844553789199,
+     "kernel_norm": 429.1353480393356,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-2.0-6",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.0956121003683,
+       -19.344133556177567,
+       -35.57418298204846,
+       427.1438750628207,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.002108824710210681,
+     "hessian_largest": 78.19604210390447,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 7.157024094509118e-08,
+     "iterations": 34,
+     "distance_from_nash": [
+      429.2808364843175
+     ],
+     "leader_change_percent": -17.069424488369346,
+     "follower_change_percent": 304.1371694119138
+    },
+    {
+     "leader_cost": 12.594477672262105,
+     "follower_cost": 11.698434191277798,
+     "kernel_norm": 85.08958217704603,
+     "unstable_without_follower": 2,
+     "hits": 6,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-1",
+      "random-0.5-5",
+      "random-2.0-7",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.97808533437285,
+       -25.59919926042544,
+       -1.8193798652419084,
+       80.8264447706409,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.10091087511932448,
+     "hessian_largest": 27.64836857347609,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.0869080020546642e-08,
+     "iterations": 26,
+     "distance_from_nash": [
+      86.18611357636406
+     ],
+     "leader_change_percent": -3.47207929794821,
+     "follower_change_percent": 33.747665807442495
+    },
+    {
+     "leader_cost": 12.710843423947212,
+     "follower_cost": 9.027164501328711,
+     "kernel_norm": 44.90821630133739,
+     "unstable_without_follower": 1,
+     "hits": 11,
+     "labels": [
+      "nash",
+      "zero",
+      "team",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.681462767592564,
+       20.633798190008054,
+       -4.075945845060688,
+       -39.11187779147318,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.09109735226486772,
+     "hessian_largest": 1.2690429653960056,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.1421945185242039e-07,
+     "iterations": 11,
+     "distance_from_nash": [
+      42.59837304679412
+     ],
+     "leader_change_percent": -2.5802166623239424,
+     "follower_change_percent": 3.2071609902045246
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 931,
+   "lyapunov_solves": 2726,
+   "team": {
+    "leader_cost": 18.932919051924113,
+    "follower_cost": 0.7381407735771085
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.75,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.075838684881777,
+     "follower_cost": 8.08041613796691,
+     "kernel_norm": 7.684866223126857,
+     "follower_kernel_norm": 8.699126229074462,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.223979883753803,
+     "follower_cost": 156.30460088185674,
+     "kernel_norm": 45.68554135776126,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.2903182731880625,
+       -0.11321534166894064,
+       -20.513785624264518,
+       40.47657351318434,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.3968572243974328,
+     "hessian_largest": 34923.654231003355,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 4.7852682159613605e-06,
+     "iterations": 28,
+     "distance_from_nash": [
+      45.60493600989997
+     ],
+     "leader_change_percent": -37.105526597981594,
+     "follower_change_percent": 1834.363258192097
+    },
+    {
+     "leader_cost": 8.49617303471086,
+     "follower_cost": 193.93277263442738,
+     "kernel_norm": 26.93338402327363,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4186682007576703,
+       0.6858166728585104,
+       1.7560278236429832,
+       -26.758236878643476,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1839698208046446,
+     "hessian_largest": 949.9667060786802,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.2575244252136611e-06,
+     "iterations": 24,
+     "distance_from_nash": [
+      28.44777909478843
+     ],
+     "leader_change_percent": -35.023876942332606,
+     "follower_change_percent": 2300.0344700467645
+    },
+    {
+     "leader_cost": 10.84717460766426,
+     "follower_cost": 34.58989632768177,
+     "kernel_norm": 438.62210791610147,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-0.5-0",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       8.0376238167406,
+       -19.843362006580147,
+       -35.44445151170887,
+       436.66312186564903,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0020567021041234756,
+     "hessian_largest": 79.94842728272957,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 4.664915792420275e-07,
+     "iterations": 44,
+     "distance_from_nash": [
+      438.77053710662574
+     ],
+     "leader_change_percent": -17.044138666181993,
+     "follower_change_percent": 328.0707297382438
+    },
+    {
+     "leader_cost": 12.735662541486453,
+     "follower_cost": 8.341872298735625,
+     "kernel_norm": 42.11234367574218,
+     "unstable_without_follower": 1,
+     "hits": 11,
+     "labels": [
+      "nash",
+      "zero",
+      "withdraw-0-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-0.5-4",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "random-2.0-11",
+      "previous-4"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.688247859693593,
+       20.38899693421459,
+       -4.185058055664709,
+       -35.9929287988409,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.09821782581674289,
+     "hessian_largest": 1.2948398918046846,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 8.278415203624926e-08,
+     "iterations": 17,
+     "distance_from_nash": [
+      39.66292592533159
+     ],
+     "leader_change_percent": -2.6015627111447444,
+     "follower_change_percent": 3.2356769293134313
+    },
+    {
+     "leader_cost": 12.753177450809206,
+     "follower_cost": 11.043418908516399,
+     "kernel_norm": 84.58756622299904,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-1",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-7",
+      "previous-3"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.896396508692871,
+       -28.207460811495906,
+       -2.0270011464264006,
+       79.42119676538151,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.09115037220005899,
+     "hessian_largest": 25.618881348333073,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.0751277577829535e-07,
+     "iterations": 19,
+     "distance_from_nash": [
+      85.82771136234533
+     ],
+     "leader_change_percent": -2.4676140616940354,
+     "follower_change_percent": 36.66893783635011
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "team",
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1006,
+   "lyapunov_solves": 2953,
+   "team": {
+    "leader_cost": 21.264789819182536,
+    "follower_cost": -2.59419804312542
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.8,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.10437571467021,
+     "follower_cost": 7.412561308078279,
+     "kernel_norm": 7.698937537018792,
+     "follower_kernel_norm": 8.677612486931906,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.276934551400263,
+     "follower_cost": 159.37363964372102,
+     "kernel_norm": 45.40536815755537,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.235957173296503,
+       -0.06758035157056547,
+       -20.259724891965945,
+       40.296044349296686,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.4232634624410859,
+     "hessian_largest": 39783.35930824342,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 9.531989282184428e-09,
+     "iterations": 26,
+     "distance_from_nash": [
+      45.32857320047107
+     ],
+     "leader_change_percent": -36.83839099535034,
+     "follower_change_percent": 2050.0481819966085
+    },
+    {
+     "leader_cost": 8.502144574170073,
+     "follower_cost": 193.52835424592953,
+     "kernel_norm": 26.950551845438998,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.420817844690166,
+       0.6841565100101167,
+       1.7486318400333185,
+       -26.77584923572654,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.1842086989680265,
+     "hessian_largest": 953.4041273224407,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 6.173262999419384e-08,
+     "iterations": 23,
+     "distance_from_nash": [
+      28.469518018842887
+     ],
+     "leader_change_percent": -35.11980456534063,
+     "follower_change_percent": 2510.816237499723
+    },
+    {
+     "leader_cost": 10.87439608733918,
+     "follower_cost": 33.822813706740355,
+     "kernel_norm": 448.19967762563556,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-2.0-11",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.976121039527519,
+       -20.35157527669394,
+       -35.276705801243565,
+       446.27424295880667,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.0020071673414387187,
+     "hessian_largest": 81.8672755460691,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 7.480798426743713e-07,
+     "iterations": 46,
+     "distance_from_nash": [
+      448.35104796526804
+     ],
+     "leader_change_percent": -17.01706113962065,
+     "follower_change_percent": 356.290508786483
+    },
+    {
+     "leader_cost": 12.760200072135135,
+     "follower_cost": 7.655830030713492,
+     "kernel_norm": 39.59992985213722,
+     "unstable_without_follower": 1,
+     "hits": 12,
+     "labels": [
+      "nash",
+      "zero",
+      "withdraw-0-1",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-6",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-9",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.694039237492918,
+       20.160529763714695,
+       -4.305209653443505,
+       -33.14155235451962,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.10540885738702234,
+     "hessian_largest": 1.3260008434611097,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 1.3469069595116676e-07,
+     "iterations": 15,
+     "distance_from_nash": [
+      37.007458419449506
+     ],
+     "leader_change_percent": -2.6264176945855935,
+     "follower_change_percent": 3.281844325120076
+    },
+    {
+     "leader_cost": 12.93541610511448,
+     "follower_cost": 10.393783096418646,
+     "kernel_norm": 84.78698376636979,
+     "unstable_without_follower": 2,
+     "hits": 4,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-4",
+      "random-0.5-5",
+      "previous-4"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.782092477182392,
+       -31.227194104535602,
+       -2.1022847669854476,
+       78.5065512231034,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.081110462246605,
+     "hessian_largest": 23.156361073940282,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.6182832636604546e-08,
+     "iterations": 18,
+     "distance_from_nash": [
+      86.18411178020834
+     ],
+     "leader_change_percent": -1.2893373422328012,
+     "follower_change_percent": 40.218511044102996
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "team",
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 843,
+   "lyapunov_solves": 2464,
+   "team": {
+    "leader_cost": 25.134385240779057,
+    "follower_cost": -7.614944453115043
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.85,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.13311034655195,
+     "follower_cost": 6.743063715610461,
+     "kernel_norm": 7.713105619439179,
+     "follower_kernel_norm": 8.656306644516869,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.335780707933882,
+     "follower_cost": 162.73276490782447,
+     "kernel_norm": 45.11942211240207,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.180228582742983,
+       -0.02259726217175624,
+       -20.00172351297801,
+       40.110572539690516,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.45156779559290894,
+     "hessian_largest": 45575.787787870606,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.8644064922659272e-06,
+     "iterations": 30,
+     "distance_from_nash": [
+      45.046760664546774
+     ],
+     "leader_change_percent": -36.52851085559933,
+     "follower_change_percent": 2313.3357146113217
+    },
+    {
+     "leader_cost": 8.508141801097468,
+     "follower_cost": 193.1235393868287,
+     "kernel_norm": 26.96770441894356,
+     "unstable_without_follower": 2,
+     "hits": 2,
+     "labels": [
+      "random-2.0-7",
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.4229581972214254,
+       0.6824964350608257,
+       1.7412186164112151,
+       -26.793445309403896,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18445166434995616,
+     "hessian_largest": 956.8072596019701,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 2.502842671608969e-07,
+     "iterations": 38,
+     "distance_from_nash": [
+      28.491276575143058
+     ],
+     "leader_change_percent": -35.216094462106994,
+     "follower_change_percent": 2764.032545617803
+    },
+    {
+     "leader_cost": 10.902062945336176,
+     "follower_cost": 33.04696068158254,
+     "kernel_norm": 457.8712034248183,
+     "unstable_without_follower": 3,
+     "hits": 3,
+     "labels": [
+      "random-2.0-9",
+      "random-2.0-11",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.911035458669905,
+       -20.869140376862624,
+       -35.068844299400006,
+       455.98038289283704,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.001960046531909786,
+     "hessian_largest": 83.9708981039054,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 8.304694180800562e-07,
+     "iterations": 30,
+     "distance_from_nash": [
+      458.0255177531051
+     ],
+     "leader_change_percent": -16.98795900090436,
+     "follower_change_percent": 390.0882162076789
+    },
+    {
+     "leader_cost": 12.784471750491338,
+     "follower_cost": 6.9689475633162745,
+     "kernel_norm": 37.33731246914122,
+     "unstable_without_follower": 1,
+     "hits": 9,
+     "labels": [
+      "nash",
+      "zero",
+      "withdraw-0-1",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-8",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.699032333080512,
+       19.946161742759124,
+       -4.433840606946661,
+       -30.523590179114144,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.11265225018487293,
+     "hessian_largest": 1.3684593559810003,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 2.3139261626002075e-08,
+     "iterations": 16,
+     "distance_from_nash": [
+      34.59859736591317
+     ],
+     "leader_change_percent": -2.6546536719852165,
+     "follower_change_percent": 3.3498696917676085
+    },
+    {
+     "leader_cost": 13.144853446325845,
+     "follower_cost": 9.753125548989434,
+     "kernel_norm": 85.77331482403551,
+     "unstable_without_follower": 2,
+     "hits": 5,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "previous-4"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.620684905652962,
+       -34.646542124823526,
+       -2.0172474763537402,
+       78.15865850112284,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.07147916297993351,
+     "hessian_largest": 20.672665603366628,
+     "converged": false,
+     "stalled": true,
+     "gradient_norm": 1.2975434430819278e-06,
+     "iterations": 26,
+     "distance_from_nash": [
+      87.3359173061997
+     ],
+     "leader_change_percent": 0.08941598344963339,
+     "follower_change_percent": 44.63937996626905
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "team",
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 1155,
+   "lyapunov_solves": 3400,
+   "team": {
+    "leader_cost": 32.28944973085165,
+    "follower_cost": -16.18553564558449
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  },
+  {
+   "theta": 1.0,
+   "phi": 0.9,
+   "n": 16,
+   "ensemble_exponent": 2.0,
+   "leader_modes": 4,
+   "feedback_nash": [
+    {
+     "leader_cost": 13.162044753998838,
+     "follower_cost": 6.07190577407072,
+     "kernel_norm": 7.72737152988598,
+     "follower_kernel_norm": 8.63521327524098,
+     "unstable_without_follower": 1,
+     "unstable_without_leader": 1
+    }
+   ],
+   "minima": [
+    {
+     "leader_cost": 8.40112421248497,
+     "follower_cost": 166.3769510736291,
+     "kernel_norm": 44.82877901319893,
+     "unstable_without_follower": 3,
+     "hits": 1,
+     "labels": [
+      "previous-0"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       5.123274543789783,
+       0.021377510950887375,
+       -19.740403036794078,
+       39.92101597792994,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.4818730744155729,
+     "hessian_largest": 52520.687352886045,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.0360958559005554e-08,
+     "iterations": 27,
+     "distance_from_nash": [
+      44.76059894869554
+     ],
+     "leader_change_percent": -36.171587549627695,
+     "follower_change_percent": 2640.110885516704
+    },
+    {
+     "leader_cost": 8.514164916860304,
+     "follower_cost": 192.71833449019218,
+     "kernel_norm": 26.98484004803962,
+     "unstable_without_follower": 2,
+     "hits": 1,
+     "labels": [
+      "previous-1"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       -2.425089514358506,
+       0.6808362599782113,
+       1.733787554115843,
+       -26.81102340400163,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.18469876356324003,
+     "hessian_largest": 960.1705221099709,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 5.3016822954765056e-08,
+     "iterations": 22,
+     "distance_from_nash": [
+      28.513053691098737
+     ],
+     "leader_change_percent": -35.31274907514985,
+     "follower_change_percent": 3073.934867585901
+    },
+    {
+     "leader_cost": 10.93021186872526,
+     "follower_cost": 32.26208684318249,
+     "kernel_norm": 467.6388910485883,
+     "unstable_without_follower": 3,
+     "hits": 2,
+     "labels": [
+      "random-2.0-11",
+      "previous-2"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       7.842239347836788,
+       -21.39638684941963,
+       -34.818609346041185,
+       465.7837382049339,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.001915183352780781,
+     "hessian_largest": 86.28125261692131,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.391064185331753e-08,
+     "iterations": 49,
+     "distance_from_nash": [
+      467.79615517659806
+     ],
+     "leader_change_percent": -16.956581800069564,
+     "follower_change_percent": 431.3337861887369
+    },
+    {
+     "leader_cost": 12.808492532357592,
+     "follower_cost": 6.281145629182272,
+     "kernel_norm": 35.29542623931447,
+     "unstable_without_follower": 1,
+     "hits": 10,
+     "labels": [
+      "nash",
+      "zero",
+      "withdraw-0-1",
+      "random-0.5-1",
+      "random-0.5-2",
+      "random-0.5-3",
+      "random-2.0-7",
+      "random-2.0-8",
+      "random-2.0-10",
+      "previous-3"
+     ],
+     "from_nash": true,
+     "from_nash_equilibria": [
+      1
+     ],
+     "gain": [
+      [
+       6.703380706395109,
+       19.743702730124696,
+       -4.568709471433734,
+       -28.109516125150865,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.11993899602740106,
+     "hessian_largest": 1.430660516346172,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.271216347418853e-08,
+     "iterations": 16,
+     "distance_from_nash": [
+      32.407615573926876
+     ],
+     "leader_change_percent": -2.6861496693652525,
+     "follower_change_percent": 3.4460326443978078
+    },
+    {
+     "leader_cost": 13.386586261718492,
+     "follower_cost": 9.128199917231928,
+     "kernel_norm": 87.5126993992263,
+     "unstable_without_follower": 2,
+     "hits": 6,
+     "labels": [
+      "random-0.5-0",
+      "random-0.5-4",
+      "random-0.5-5",
+      "random-2.0-6",
+      "random-2.0-9",
+      "previous-4"
+     ],
+     "from_nash": false,
+     "from_nash_equilibria": [],
+     "gain": [
+      [
+       6.395876472182002,
+       -38.43957995518656,
+       -1.765010996757372,
+       78.33804152097548,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "hessian_smallest": 0.06270784224217023,
+     "hessian_largest": 18.411711499209936,
+     "converged": true,
+     "stalled": false,
+     "gradient_norm": 4.193545329528726e-08,
+     "iterations": 23,
+     "distance_from_nash": [
+      89.24526571237638
+     ],
+     "leader_change_percent": 1.7059773911757443,
+     "follower_change_percent": 50.335006122998706
+    }
+   ],
+   "starts": 24,
+   "rejected_random_draws": 0,
+   "inadmissible_starts": [
+    "team",
+    "regulator",
+    "withdraw-0",
+    "withdraw-1"
+   ],
+   "not_converged": [],
+   "end_states": [],
+   "seed": 3003,
+   "random_center": "nash",
+   "riccati_solves": 828,
+   "lyapunov_solves": 2419,
+   "team": {
+    "leader_cost": 47.91873446071826,
+    "follower_cost": -33.76323793019584
+   },
+   "follower_input_on_unstable_modes": [
+    0.22999999999999998,
+    -0.24951678557834212
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "pde-feedback-games-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "e2e": "npm run build && playwright test",
+    "audit": "npm run build && node scripts/audit.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^13.9.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "katex": "^0.19.1"
+  }
+}

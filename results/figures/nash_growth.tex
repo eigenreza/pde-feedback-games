@@ -1,0 +1,75 @@
+\begin{tikzpicture}[x=1cm, y=1cm]
+\definecolor{seriesA}{HTML}{257DE0}
+\definecolor{seriesB}{HTML}{F47230}
+\definecolor{seriesC}{HTML}{00B894}
+\definecolor{seriesD}{HTML}{6A4CE2}
+\definecolor{ink}{HTML}{191919}
+\definecolor{muted}{HTML}{666666}
+\definecolor{rule}{HTML}{D9D9D9}
+\draw[rule, line width=0.3pt] (0.000,0.000) -- (9.000,0.000);
+\node[left, font=\footnotesize, text=muted] at (0.000,0.000) {$10^{0}$};
+\draw[rule, line width=0.3pt] (0.000,1.667) -- (9.000,1.667);
+\node[left, font=\footnotesize, text=muted] at (0.000,1.667) {$10^{1}$};
+\draw[rule, line width=0.3pt] (0.000,3.333) -- (9.000,3.333);
+\node[left, font=\footnotesize, text=muted] at (0.000,3.333) {$10^{2}$};
+\draw[rule, line width=0.3pt] (0.000,5.000) -- (9.000,5.000);
+\node[left, font=\footnotesize, text=muted] at (0.000,5.000) {$10^{3}$};
+\draw[muted, line width=0.3pt] (0.281,0.000) -- (0.281,-0.080);
+\node[below, font=\footnotesize, text=muted] at (0.281,-0.060) {$2$};
+\draw[muted, line width=0.3pt] (1.406,0.000) -- (1.406,-0.080);
+\node[below, font=\footnotesize, text=muted] at (1.406,-0.060) {$6$};
+\draw[muted, line width=0.3pt] (2.531,0.000) -- (2.531,-0.080);
+\node[below, font=\footnotesize, text=muted] at (2.531,-0.060) {$10$};
+\draw[muted, line width=0.3pt] (3.656,0.000) -- (3.656,-0.080);
+\node[below, font=\footnotesize, text=muted] at (3.656,-0.060) {$14$};
+\draw[muted, line width=0.3pt] (4.781,0.000) -- (4.781,-0.080);
+\node[below, font=\footnotesize, text=muted] at (4.781,-0.060) {$18$};
+\draw[muted, line width=0.3pt] (5.906,0.000) -- (5.906,-0.080);
+\node[below, font=\footnotesize, text=muted] at (5.906,-0.060) {$22$};
+\draw[muted, line width=0.3pt] (7.031,0.000) -- (7.031,-0.080);
+\node[below, font=\footnotesize, text=muted] at (7.031,-0.060) {$26$};
+\draw[muted, line width=0.3pt] (8.156,0.000) -- (8.156,-0.080);
+\node[below, font=\footnotesize, text=muted] at (8.156,-0.060) {$30$};
+\draw[muted, line width=0.4pt] (0.000,0.000) -- (9.000,0.000);
+\node[below, font=\small] at (4.500,-0.500) {degree $k$ of the form};
+\node[above right, font=\small, inner xsep=0pt] at (-0.750,5.050) {norm of $V_1^{[k]}$};
+\begin{scope}
+\clip (-0.100,-0.100) rectangle (9.100,5.100);
+\draw[seriesA, line width=0.9pt, line join=round] (0.281,2.091) -- (0.844,1.777) -- (1.406,0.179) -- (1.969,0.104) -- (2.531,0.207) -- (3.094,0.406) -- (3.656,0.666) -- (4.219,0.965) -- (4.781,1.293) -- (5.344,1.643) -- (5.906,2.011) -- (6.469,2.393) -- (7.031,2.787) -- (7.594,3.192) -- (8.156,3.605);
+\draw[seriesB, line width=0.9pt, line join=round] (0.281,2.092) -- (0.844,1.904) -- (1.406,1.398) -- (1.969,0.624) -- (2.531,0.678) -- (3.094,0.518) -- (3.656,0.688) -- (4.219,0.756) -- (4.781,0.951);
+\draw[seriesC, line width=0.9pt, line join=round] (0.281,2.092) -- (0.844,1.968) -- (1.406,1.775) -- (1.969,1.395) -- (2.531,0.976) -- (3.094,1.206);
+\path[fill=seriesA, draw=white, line width=0.4pt] (0.281,2.091) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (0.844,1.777) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (1.406,0.179) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (1.969,0.104) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (2.531,0.207) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (3.094,0.406) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (3.656,0.666) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (4.219,0.965) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (4.781,1.293) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (5.344,1.643) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (5.906,2.011) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (6.469,2.393) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (7.031,2.787) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (7.594,3.192) circle (1.9pt);
+\path[fill=seriesA, draw=white, line width=0.4pt] (8.156,3.605) circle (1.9pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (0.281,2.092) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (0.844,1.904) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (1.406,1.398) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (1.969,0.624) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (2.531,0.678) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (3.094,0.518) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (3.656,0.688) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (4.219,0.756) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesB, draw=white, line width=0.4pt] (4.781,0.951) ++(-1.7pt,-1.7pt) rectangle ++(3.4pt,3.4pt);
+\path[fill=seriesC, draw=white, line width=0.4pt] (0.281,2.092) ++(0,2.4pt) -- ++(-2.2pt,-3.9pt) -- ++(4.4pt,0) -- cycle;
+\path[fill=seriesC, draw=white, line width=0.4pt] (0.844,1.968) ++(0,2.4pt) -- ++(-2.2pt,-3.9pt) -- ++(4.4pt,0) -- cycle;
+\path[fill=seriesC, draw=white, line width=0.4pt] (1.406,1.775) ++(0,2.4pt) -- ++(-2.2pt,-3.9pt) -- ++(4.4pt,0) -- cycle;
+\path[fill=seriesC, draw=white, line width=0.4pt] (1.969,1.395) ++(0,2.4pt) -- ++(-2.2pt,-3.9pt) -- ++(4.4pt,0) -- cycle;
+\path[fill=seriesC, draw=white, line width=0.4pt] (2.531,0.976) ++(0,2.4pt) -- ++(-2.2pt,-3.9pt) -- ++(4.4pt,0) -- cycle;
+\path[fill=seriesC, draw=white, line width=0.4pt] (3.094,1.206) ++(0,2.4pt) -- ++(-2.2pt,-3.9pt) -- ++(4.4pt,0) -- cycle;
+\end{scope}
+\node[right, font=\footnotesize, inner xsep=3pt] at (8.156,3.605) {$n=2$};
+\node[right, font=\footnotesize, inner xsep=3pt] at (4.781,0.951) {$n=3$};
+\node[right, font=\footnotesize, inner xsep=3pt] at (3.094,1.206) {$n=4$};
+\end{tikzpicture}

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="How Blue's rule is found: the loop step by step, the rules as curves along the rod, and the checks against known answers." />
+    <meta name="color-scheme" content="dark light" />
+    <title>How it is computed | pde-feedback-games</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Sets the theme before the first paint: the stored choice, or else the system setting.
+      (function () {
+        var theme = null;
+        try {
+          theme = window.localStorage.getItem("pde-feedback-games.theme");
+        } catch (error) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the loop</a>
+    <header class="site-header" id="site-header"></header>
+
+    <main id="main" class="prose">
+      <h1 class="intro">Blue's rule is found by a loop: propose a rule, let Orange find its best reply, read Blue's bill, improve.</h1>
+      <p class="how-to">Press Play to watch the loop run, or drag the slider.</p>
+
+      <p id="load-error" class="notice" role="alert" hidden>
+        The numbers on this page could not be loaded.
+        <button id="retry" type="button">Retry</button>
+      </p>
+
+      <div id="content" hidden>
+        <section aria-labelledby="loop-heading">
+          <h2 id="loop-heading">The loop, replayed</h2>
+          <p>
+            This is the run that produced the rule of the Play page, step by step. It starts from what Blue does as a rival, so Blue's bill falls
+            from there. Watch Orange's bill in the sentence under the charts as well.
+          </p>
+          <ol class="loop" id="loop"></ol>
+          <div class="replay">
+            <button id="loop-play" type="button" class="primary">Play</button>
+            <label for="loop-step">Step</label>
+            <input id="loop-step" type="range" min="0" max="1" step="1" value="0" />
+            <output id="loop-count" for="loop-step"></output>
+          </div>
+          <div class="chart-pair">
+            <div>
+              <p class="chart-caption">Blue's average bill at each step. The ring marks the current step.</p>
+              <div id="bill-chart"></div>
+            </div>
+            <div>
+              <p class="chart-caption">Blue's rule at the current step, as a curve along the rod.</p>
+              <div id="rule-chart"></div>
+            </div>
+          </div>
+          <p id="loop-sentence" class="sentence" role="status"></p>
+        </section>
+
+        <section aria-labelledby="curves-heading">
+          <h2 id="curves-heading">Rules are curves along the rod</h2>
+          <p>
+            For the simple rod, each player's rule is a curve along the rod. Where a curve is above zero, warmth at that place makes the player cool
+            its stretch. Where it is below zero, warmth there makes the player heat. The further from zero, the stronger the reaction.
+          </p>
+          <div class="replay">
+            <label for="modes">Wave shapes that describe the rod</label>
+            <input id="modes" type="range" min="0" max="1" step="1" value="0" />
+            <output id="modes-count" for="modes"></output>
+          </div>
+          <p class="chart-caption">Both rules as curves along the rod. The bars on the axis mark where each player pushes.</p>
+          <div id="modes-chart"></div>
+          <p id="modes-sentence" class="sentence" role="status"></p>
+        </section>
+
+        <section aria-labelledby="surface-heading">
+          <h2 id="surface-heading">For the rod that fights back</h2>
+          <p>
+            The rule comes from a surface that says how expensive each state of the rod will be. The dots are bills measured by running the rod from
+            those states.
+          </p>
+          <p class="chart-caption">
+            Blue's surface when the two play as rivals, over two of the wave shapes. The shade stands for the bill, as the scale under the picture
+            shows. Where a dot has the shade of the surface around it, the surface gives the bill that was measured there.
+          </p>
+          <div id="surface" class="surface"></div>
+          <p id="surface-sentence" class="chart-note"></p>
+          <details class="chart-details" id="surface-details">
+            <summary>The picture as numbers<span class="visually-hidden">: Blue's surface and the measured bills</span></summary>
+            <div id="surface-table"></div>
+          </details>
+        </section>
+
+        <section aria-labelledby="checks-heading">
+          <h2 id="checks-heading">Known answers first</h2>
+          <p>Before the loop was trusted with the game, it had to reproduce three problems whose answer is known.</p>
+          <ul class="tiles" id="tiles"></ul>
+        </section>
+
+        <details class="details" id="details">
+          <summary>Details<span class="visually-hidden"> of the loop, the surface and the checks</span></summary>
+          <div id="details-body"></div>
+        </details>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+    <script type="module" src="./src/method.ts"></script>
+  </body>
+</html>

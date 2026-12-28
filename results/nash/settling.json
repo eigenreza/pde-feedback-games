@@ -1,0 +1,364 @@
+{
+ "cases": [
+  {
+   "setting": {
+    "n": 8,
+    "weights": "S",
+    "equilibrium": "alternating replies",
+    "kappa": 1.0,
+    "degrees": [
+     2,
+     4
+    ],
+    "radii": [
+     0.05,
+     0.1,
+     0.2,
+     0.4
+    ],
+    "states": 64,
+    "ensemble_exponent": 2.0,
+    "decades": 12.0,
+    "escape_norm": 50.0
+   },
+   "decay_rate": 1.5139721797165928,
+   "rows": [
+    {
+     "degree": 2,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.317489337947396
+    },
+    {
+     "degree": 2,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.317489337947396
+    },
+    {
+     "degree": 2,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.317489337947396
+    },
+    {
+     "degree": 2,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.317489337947396
+    },
+    {
+     "degree": 4,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.466852409528801
+    },
+    {
+     "degree": 4,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.466852409528801
+    },
+    {
+     "degree": 4,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.466852409528801
+    },
+    {
+     "degree": 4,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.466852409528801
+    }
+   ],
+   "name": "S_a_n8"
+  },
+  {
+   "setting": {
+    "n": 8,
+    "weights": "F",
+    "equilibrium": "alternating replies",
+    "kappa": 1.0,
+    "degrees": [
+     2,
+     4
+    ],
+    "radii": [
+     0.05,
+     0.1,
+     0.2,
+     0.4
+    ],
+    "states": 64,
+    "ensemble_exponent": 2.0,
+    "decades": 12.0,
+    "escape_norm": 50.0
+   },
+   "decay_rate": 1.0315896918257534,
+   "rows": [
+    {
+     "degree": 2,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 4.500775315075047,
+     "largest_law_coefficient": 40.19787952011652
+    },
+    {
+     "degree": 2,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 4.498155603424853,
+     "largest_law_coefficient": 40.19787952011652
+    },
+    {
+     "degree": 2,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 4.487166868063667,
+     "largest_law_coefficient": 40.19787952011652
+    },
+    {
+     "degree": 2,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 4.444834758259017,
+     "largest_law_coefficient": 40.19787952011652
+    },
+    {
+     "degree": 4,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 4.501629324474361,
+     "largest_law_coefficient": 1796.0635151636666
+    },
+    {
+     "degree": 4,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 4.501175672071371,
+     "largest_law_coefficient": 1796.0635151636666
+    },
+    {
+     "degree": 4,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 60,
+     "largest_amplification": 4.49918715116311,
+     "largest_law_coefficient": 1796.0635151636666
+    },
+    {
+     "degree": 4,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 37,
+     "largest_amplification": 4.491930859620491,
+     "largest_law_coefficient": 1796.0635151636666
+    }
+   ],
+   "name": "F_a_n8"
+  },
+  {
+   "setting": {
+    "n": 8,
+    "weights": "F",
+    "equilibrium": "alternating replies, other start",
+    "kappa": 1.0,
+    "degrees": [
+     2,
+     4
+    ],
+    "radii": [
+     0.05,
+     0.1,
+     0.2,
+     0.4
+    ],
+    "states": 64,
+    "ensemble_exponent": 2.0,
+    "decades": 12.0,
+    "escape_norm": 50.0
+   },
+   "decay_rate": 1.4887856992525577,
+   "rows": [
+    {
+     "degree": 2,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.24638059211621
+    },
+    {
+     "degree": 2,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.24638059211621
+    },
+    {
+     "degree": 2,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.24638059211621
+    },
+    {
+     "degree": 2,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 7.24638059211621
+    },
+    {
+     "degree": 4,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.606886007630747
+    },
+    {
+     "degree": 4,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.606886007630747
+    },
+    {
+     "degree": 4,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.606886007630747
+    },
+    {
+     "degree": 4,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 1.0000000000000002,
+     "largest_law_coefficient": 12.606886007630747
+    }
+   ],
+   "name": "F_b_n8"
+  },
+  {
+   "setting": {
+    "n": 8,
+    "weights": "F",
+    "equilibrium": "Newton search",
+    "kappa": 1.0,
+    "degrees": [
+     2,
+     4
+    ],
+    "radii": [
+     0.05,
+     0.1,
+     0.2,
+     0.4
+    ],
+    "states": 64,
+    "ensemble_exponent": 2.0,
+    "decades": 12.0,
+    "escape_norm": 50.0
+   },
+   "decay_rate": 0.47086235529944054,
+   "rows": [
+    {
+     "degree": 2,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 2.7434741710992867,
+     "largest_law_coefficient": 20.091409935347105
+    },
+    {
+     "degree": 2,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 2.7423588112586157,
+     "largest_law_coefficient": 20.091409935347105
+    },
+    {
+     "degree": 2,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 2.738165837567291,
+     "largest_law_coefficient": 20.091409935347105
+    },
+    {
+     "degree": 2,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 2.7215269981385406,
+     "largest_law_coefficient": 20.091409935347105
+    },
+    {
+     "degree": 4,
+     "radius": 0.05,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 2.742861000372801,
+     "largest_law_coefficient": 3121.399658079093
+    },
+    {
+     "degree": 4,
+     "radius": 0.1,
+     "states": 64,
+     "returned": 64,
+     "largest_amplification": 2.740106322911906,
+     "largest_law_coefficient": 3121.399658079093
+    },
+    {
+     "degree": 4,
+     "radius": 0.2,
+     "states": 64,
+     "returned": 59,
+     "largest_amplification": 2.7285438711282555,
+     "largest_law_coefficient": 3121.399658079093
+    },
+    {
+     "degree": 4,
+     "radius": 0.4,
+     "states": 64,
+     "returned": 36,
+     "largest_amplification": 2.677866854554619,
+     "largest_law_coefficient": 3121.399658079093
+    }
+   ],
+   "name": "F_c_n8"
+  }
+ ]
+}

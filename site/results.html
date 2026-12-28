@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="The main findings of the two papers behind the site, each with its status, a chart from the result files and the numbers." />
+    <meta name="color-scheme" content="dark light" />
+    <title>Results | pde-feedback-games</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Sets the theme before the first paint: the stored choice, or else the system setting.
+      (function () {
+        var theme = null;
+        try {
+          theme = window.localStorage.getItem("pde-feedback-games.theme");
+        } catch (error) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the findings</a>
+    <header class="site-header" id="site-header"></header>
+
+    <main id="main" class="prose">
+      <h1 class="intro">The main findings of the two papers, with the numbers behind them.</h1>
+      <p class="how-to">Each chart has one sentence that says what to look at.</p>
+
+      <p id="load-error" class="notice" role="alert" hidden>
+        The findings could not be loaded.
+        <button id="retry" type="button">Retry</button>
+      </p>
+
+      <div id="content" hidden>
+        <p class="reading">
+          The papers call a bill a cost, a rule a feedback law, and a wave shape a mode. On this page Blue is the leader, or the first player, and
+          Orange is the follower, or the second player. Each finding says whether it is proved or observed. Costs are averages over random starting
+          profiles unless a start is named.
+        </p>
+        <div id="papers"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+    <script type="module" src="./src/results.ts"></script>
+  </body>
+</html>

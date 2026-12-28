@@ -1,0 +1,52 @@
+# local notes
+_admin/
+
+# environment files
+.env
+*.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Node
+node_modules/
+dist/
+build/
+test-results/
+playwright-report/
+
+# results that are rebuilt on demand
+results/cache/
+
+# paper sources and LaTeX build files (the built PDFs sit in paper/)
+paper/*/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+
+# editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

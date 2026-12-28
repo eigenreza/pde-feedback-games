@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="What the site shows, how to use it, what to notice, how it works, and its sources." />
+    <meta name="color-scheme" content="dark light" />
+    <title>About | pde-feedback-games</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Sets the theme before the first paint: the stored choice, or else the system setting.
+      (function () {
+        var theme = null;
+        try {
+          theme = window.localStorage.getItem("pde-feedback-games.theme");
+        } catch (error) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the text</a>
+    <header class="site-header" id="site-header"></header>
+
+    <main id="main" class="prose">
+      <h1 class="intro">What this site shows, how to use it and what to notice.</h1>
+
+      <p id="load-error" class="notice" role="alert" hidden>
+        The numbers on this page could not be loaded.
+        <button id="retry" type="button">Retry</button>
+      </p>
+
+      <section aria-labelledby="what-this-is">
+        <h2 id="what-this-is">What this is</h2>
+        <p>
+          Two controllers act on the same unstable rod, and each wants something different. If one of them commits to a rule in advance, the other adapts.
+          The one who commits pays a little less and the other pays a little more. A plan fixed in advance cannot react when the rod is bumped, and the other controller has to make up for it. A rule reacts at once.
+        </p>
+        <p>
+          The rod heats itself where it is already warm. Blue pushes on the left and wants the whole rod at rest. Orange pushes on the right and looks
+          after its own half. Each has a bill that grows while the rod is away from where that player wants it, and while that player pushes.
+        </p>
+        <div id="numbers" class="numbers" hidden>
+          <table>
+            <caption>
+              Average bills over many random starting shapes. Lower is better.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Player</th>
+                <th scope="col">As rivals</th>
+                <th scope="col">Blue commits to a rule</th>
+                <th scope="col">Change</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="marker square" aria-hidden="true"></span>Blue</th>
+                <td id="n-blue-rivals"></td>
+                <td id="n-blue-committed"></td>
+                <td id="n-blue-change"></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="marker round" aria-hidden="true"></span>Orange</th>
+                <td id="n-orange-rivals"></td>
+                <td id="n-orange-committed"></td>
+                <td id="n-orange-change"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="how-to-use-it">
+        <h2 id="how-to-use-it">How to use it</h2>
+        <ol>
+          <li>Open <a href="./">Play</a>. Press Play if the rod is not moving.</li>
+          <li>Change the rules of the game, and watch the rod and the two bills.</li>
+          <li>Switch to the second rod under Rod, and try the same rules there.</li>
+          <li>Bump the rod. Drag on it, or use the control named Bump here.</li>
+          <li>Open <a href="./compare.html">Compare</a> to see who pays what under each set of rules.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="what-to-notice">
+        <h2 id="what-to-notice">What to notice</h2>
+        <ul>
+          <li>Without control the rod runs away.</li>
+          <li>Rivals keep the rod under control, but together they pay more than a team would. <span data-fill="team"></span></li>
+          <li>
+            When Blue commits to a rule, Blue pays a little less than as a rival and Orange pays a little more. <span data-fill="change"></span>
+          </li>
+          <li>A plan made in advance cannot react to a bump, and a rule can.</li>
+          <li>Blue's rule is made for the average over many starting shapes, not for each single one. <span data-fill="shapes"></span></li>
+          <li>The rule to promise depends on the starts Blue expects. <a href="./compare.html">Compare</a> shows two such rules side by side.</li>
+          <li>
+            The search also finds rules that are better for Blue. <span data-fill="best"></span> The Play page uses another rule, the one that the
+            search reaches when it starts from what Blue does as a rival.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="tour-heading">
+        <h2 id="tour-heading">A short tour</h2>
+        <p>The tour walks you through the Play page, one thing at a time.</p>
+        <p><a class="button primary" id="about-tour" href="./#tour">Take the tour</a></p>
+      </section>
+
+      <section aria-labelledby="how-it-works">
+        <h2 id="how-it-works">How it works</h2>
+        <p>The site goes from the equation of the rod to the two bills in four steps. Choose a box to read more.</p>
+        <div id="how-diagram" class="how-diagram-frame"></div>
+        <div id="how-panel" class="how-panel" role="region" aria-label="Explanation of the chosen box" aria-live="polite" hidden></div>
+        <p class="after-diagram">
+          <a href="./how-it-is-computed.html">How it is computed</a> replays the search for Blue's rule step by step.
+          <a href="./results.html">Results</a> lists the findings of the two papers with their numbers.
+        </p>
+      </section>
+
+      <section aria-labelledby="limits">
+        <h2 id="limits">Limits</h2>
+        <p>
+          The rod is a line, so there is one space dimension. Each controller acts on a stretch of the rod, never at a single point or at an end. For
+          the simple rod the rules hold at every temperature, and the page only keeps each run inside the picture. For the rod that fights back,
+          three sets of rules are valid near rest only. The page keeps starts and bumps inside that range and pauses a run that leaves it. Blue's
+          committed rule is tuned for the average over random starting shapes, not for each single shape.
+        </p>
+      </section>
+
+      <section aria-labelledby="privacy">
+        <h2 id="privacy">Privacy</h2>
+        <p>The site sets no cookies and sends nothing about you anywhere. Everything is computed on your device.</p>
+        <details class="details">
+          <summary>Details<span class="visually-hidden"> of what is stored</span></summary>
+          <p>
+            Your browser keeps two settings for this site on your device: whether you have answered the invitation to the tour, and the theme you
+            chose. Nothing else is stored, and neither setting leaves your device.
+          </p>
+        </details>
+      </section>
+
+      <section aria-labelledby="sources">
+        <h2 id="sources">Sources and licenses</h2>
+        <ul>
+          <li>
+            The code and the text of this project are under the
+            <a href="https://github.com/eigenreza/pde-feedback-games/blob/main/LICENSE">MIT License</a>.
+          </li>
+          <li>Formulas are drawn by KaTeX, which is under the MIT License. The KaTeX fonts are under the SIL Open Font License.</li>
+          <li>The pages are put together with Vite, which is under the MIT License and adds a few lines of loading code.</li>
+          <li>No other third-party code or font is loaded. The text uses the fonts of your device.</li>
+          <li>The copyright and license notices of these parts are in <a id="about-notices" href="./third-party-notices.txt">one text file</a>. The font license is also a <a id="about-font-license" href="./OFL.txt">file of its own</a>.</li>
+        </ul>
+        <p>The two papers behind the site.</p>
+        <ul>
+          <li>
+            <a href="https://github.com/eigenreza/pde-feedback-games/blob/main/paper/feedback-nash.pdf"
+              >Taylor expansions of feedback Nash equilibria near a linear-quadratic equilibrium</a
+            >
+          </li>
+          <li>
+            <a href="https://github.com/eigenreza/pde-feedback-games/blob/main/paper/committed-feedback.pdf"
+              >A leader that commits to a feedback law: what the leader gains and what the follower pays</a
+            >
+          </li>
+        </ul>
+        <p>
+          The code, the result files and the documentation are in the
+          <a id="about-repository" href="https://github.com/eigenreza/pde-feedback-games">repository on GitHub</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+    <script type="module" src="./src/about.ts"></script>
+  </body>
+</html>

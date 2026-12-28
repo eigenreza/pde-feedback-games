@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="What Blue and Orange pay under each of five sets of rules, from one starting shape or on average, with and without a bump." />
+    <meta name="color-scheme" content="dark light" />
+    <title>Compare | pde-feedback-games</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Sets the theme before the first paint: the stored choice, or else the system setting.
+      (function () {
+        var theme = null;
+        try {
+          theme = window.localStorage.getItem("pde-feedback-games.theme");
+        } catch (error) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the charts</a>
+    <header class="site-header" id="site-header"></header>
+
+    <main id="main" class="prose">
+      <h1 class="intro">The same start, five sets of rules. Who pays what?</h1>
+      <p class="how-to">Choose a starting shape, or let the site average over many.</p>
+
+      <p id="load-error" class="notice" role="alert" hidden>
+        The numbers on this page could not be loaded.
+        <button id="retry" type="button">Retry</button>
+      </p>
+
+      <div id="content" hidden>
+        <section aria-labelledby="bills-heading">
+          <h2 id="bills-heading">Both bills under each set of rules</h2>
+          <div class="chart-controls">
+            <fieldset class="segmented" id="views">
+              <legend>Bills for</legend>
+              <div class="options" id="view-options"></div>
+            </fieldset>
+            <fieldset class="segmented" id="shapes">
+              <legend>Starting shape</legend>
+              <div class="options" id="shape-options"></div>
+            </fieldset>
+          </div>
+          <p class="chart-caption" id="hero-caption"></p>
+          <div id="hero-chart"></div>
+          <p id="hero-sentence" class="sentence" role="status"></p>
+          <p id="hero-note" class="chart-note"></p>
+          <p class="chart-note">A bill grows while the rod is away from where that player wants it, and while that player pushes. Lower is better.</p>
+        </section>
+
+        <section aria-labelledby="expects-heading">
+          <h2 id="expects-heading">What Blue expects</h2>
+          <p>
+            Blue has to choose its rule before it knows how the rod will start. A rule made for smooth starting shapes is not the rule made for rough
+            ones. The rule to promise depends on what Blue expects to face.
+          </p>
+          <fieldset class="segmented" id="expectations">
+            <legend>Blue's rule is made for</legend>
+            <div class="options" id="expectation-options"></div>
+          </fieldset>
+          <div class="chart-pair">
+            <div>
+              <p class="chart-caption">Blue's two rules as curves along the rod. The solid curve is the chosen rule.</p>
+              <div id="rules-chart"></div>
+              <p class="chart-note">
+                A curve says how strongly Blue reacts to the temperature at each place. The further from zero, the stronger the reaction. The bar on
+                the axis marks the stretch where Blue pushes.
+              </p>
+              <p id="rules-sentence" class="chart-note"></p>
+            </div>
+            <div>
+              <p class="chart-caption" id="expects-caption"></p>
+              <div id="expects-chart"></div>
+            </div>
+          </div>
+          <p id="expects-sentence" class="sentence" role="status"></p>
+          <div id="expects-table"></div>
+          <p id="flat-sentence" class="chart-note"></p>
+        </section>
+
+        <section aria-labelledby="bump-heading">
+          <h2 id="bump-heading">After a bump</h2>
+          <p>
+            In every run the same bump hits the middle of the rod at the same moment. A plan made in advance cannot react to it, and a rule can. Under
+            the plan, Blue keeps to its schedule and Orange reacts to what the rod does.
+          </p>
+          <p class="chart-caption" id="bump-caption"></p>
+          <div id="bump-chart"></div>
+          <p class="chart-note">The thin line across a bar marks the bill without the bump. The chart follows the choice at the top of the page.</p>
+          <p id="bump-sentence" class="sentence" role="status"></p>
+        </section>
+
+        <details class="details" id="details">
+          <summary>Details<span class="visually-hidden"> of the starts, the bump and all numbers</span></summary>
+          <div id="details-body"></div>
+        </details>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+    <script type="module" src="./src/compare.ts"></script>
+  </body>
+</html>

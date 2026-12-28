@@ -1,0 +1,126 @@
+{
+ "cases": [
+  {
+   "setting": {
+    "n": 4,
+    "weights": "S",
+    "kappa": 1.0,
+    "ensemble_exponent": 2.0,
+    "radius": 0.2,
+    "trajectories": 60,
+    "failed": 0,
+    "points": 360,
+    "unknowns": 45,
+    "tolerance": 1e-08
+   },
+   "fits": {
+    "costs": {
+     "player_1": {
+      "value": 0.024269902457152544,
+      "law": 0.004482690939747034,
+      "condition": 2445.917228469743,
+      "states_not_brought_to_the_origin": 0,
+      "largest_gain_from_deviating": 0.0034169219083443054,
+      "median_gain_from_deviating": 3.1956504820314014e-05
+     },
+     "player_2": {
+      "value": 0.01641202069589601,
+      "law": 0.003278580551665467,
+      "condition": 2445.917228469717,
+      "states_not_brought_to_the_origin": 0,
+      "largest_gain_from_deviating": 0.0030632167183696647,
+      "median_gain_from_deviating": 3.310623667173895e-05
+     },
+     "linear_closed_loop_stable": true
+    },
+    "costates": {
+     "player_1": {
+      "value": 0.8272331623893682,
+      "law": 0.14639216567080335,
+      "condition": 177.2367119922206
+     },
+     "player_2": {
+      "value": 1.0605094016945789,
+      "law": 0.18165894004614003,
+      "condition": 177.2367119922211
+     },
+     "linear_closed_loop_stable": false
+    },
+    "both": {
+     "player_1": {
+      "value": 0.49702954164623764,
+      "law": 0.12669013713118119,
+      "condition": 177.3841606185281
+     },
+     "player_2": {
+      "value": 0.6340555571570261,
+      "law": 0.12941801836721778,
+      "condition": 177.40482756545828
+     },
+     "linear_closed_loop_stable": false
+    }
+   }
+  },
+  {
+   "setting": {
+    "n": 4,
+    "weights": "S",
+    "kappa": 1.0,
+    "ensemble_exponent": 2.0,
+    "radius": 0.4,
+    "trajectories": 60,
+    "failed": 0,
+    "points": 360,
+    "unknowns": 45,
+    "tolerance": 1e-08
+   },
+   "fits": {
+    "costs": {
+     "player_1": {
+      "value": 0.025013789460438376,
+      "law": 0.004216470946066059,
+      "condition": 2159.1584953181964,
+      "states_not_brought_to_the_origin": 0,
+      "largest_gain_from_deviating": 0.0034486710042592886,
+      "median_gain_from_deviating": 2.9058982024554846e-05
+     },
+     "player_2": {
+      "value": 0.016679758001593985,
+      "law": 0.004446164331177458,
+      "condition": 2159.1584953182223,
+      "states_not_brought_to_the_origin": 0,
+      "largest_gain_from_deviating": 0.0031017770867263848,
+      "median_gain_from_deviating": 3.3633204010871145e-05
+     },
+     "linear_closed_loop_stable": true
+    },
+    "costates": {
+     "player_1": {
+      "value": 0.8244954173142939,
+      "law": 0.15130867519298574,
+      "condition": 166.41656424963398
+     },
+     "player_2": {
+      "value": 1.0607769465759371,
+      "law": 0.18837090969098272,
+      "condition": 166.41656424963378
+     },
+     "linear_closed_loop_stable": false
+    },
+    "both": {
+     "player_1": {
+      "value": 0.5066894982141333,
+      "law": 0.1441436498031863,
+      "condition": 166.5473031206879
+     },
+     "player_2": {
+      "value": 0.6481409898413226,
+      "law": 0.14859780364045366,
+      "condition": 166.5655341043098
+     },
+     "linear_closed_loop_stable": false
+    }
+   }
+  }
+ ]
+}

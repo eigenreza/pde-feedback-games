@@ -1,0 +1,20 @@
+{
+  "skip_globs": ["tools/hygiene_terms.json"],
+  "data_globs": ["results/**", "site/public/data/**"],
+  "allowed_emails": ["58678494+eigenreza@users.noreply.github.com"],
+  "author_source": "pyproject.toml",
+  "restricted": {
+    "author": [
+      {"glob": "LICENSE", "line": "Copyright"},
+      {"glob": "pyproject.toml", "line": "authors"},
+      {"glob": "site/package.json", "line": "\"author\""},
+      {"glob": "README.md", "line": "^(Author|Developed by|Reza Azad )"},
+      {"glob": "site/**", "line": "Developed by Reza Azad "},
+      {"glob": "paper/*.pdf", "region": "head"},
+      {"glob": "paper/*.pdf", "region": "references"}
+    ],
+    "affiliation": [
+      {"glob": "paper/*.pdf", "region": "head"}
+    ]
+  }
+}

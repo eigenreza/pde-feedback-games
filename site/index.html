@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Two controllers share one unstable rod. Each wants something different. Pick the rules of the game and watch who pays what." />
+    <meta name="color-scheme" content="dark light" />
+    <title>Play | pde-feedback-games</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Sets the theme before the first paint: the stored choice, or else the system setting.
+      (function () {
+        var theme = null;
+        try {
+          theme = window.localStorage.getItem("pde-feedback-games.theme");
+        } catch (error) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the rod</a>
+    <header class="site-header" id="site-header"></header>
+
+    <main id="main">
+      <div id="tour-top" class="tour-slot"></div>
+      <h1 class="intro">Two controllers share one unstable rod. Each wants something different.</h1>
+      <p class="how-to">Pick the rules, press Play, then drag on the rod to bump it.</p>
+
+      <p id="load-error" class="notice" role="alert" hidden>
+        The rules could not be loaded.
+        <button id="retry" type="button">Retry</button>
+      </p>
+
+      <section class="stage" id="stage" aria-label="The rod">
+        <div class="rod-frame">
+          <canvas id="rod" role="img" aria-label="The rod with its two controllers" aria-describedby="rod-description"></canvas>
+          <div id="zones-anchor" class="zones-anchor" aria-hidden="true"></div>
+          <p id="hint" class="hint" hidden>Try bumping the rod</p>
+        </div>
+        <p id="rod-description" class="visually-hidden" aria-live="polite"></p>
+        <p id="notice" class="notice" role="status" hidden></p>
+        <div id="run-state" hidden></div>
+      </section>
+
+      <section class="toolbar" aria-label="Controls">
+        <fieldset class="segmented" id="rules">
+          <legend>Rules of the game</legend>
+          <div class="options" id="rule-options"></div>
+          <p class="gloss" id="rule-gloss"></p>
+          <p class="gloss caption" id="rule-caption" hidden></p>
+        </fieldset>
+
+        <fieldset class="segmented" id="shapes">
+          <legend>Starting shape</legend>
+          <div class="options" id="shape-options"></div>
+          <p class="gloss" id="shape-gloss" hidden></p>
+        </fieldset>
+
+        <fieldset class="segmented" id="rods">
+          <legend>Rod</legend>
+          <div class="options" id="rod-options"></div>
+          <p class="gloss" id="rod-gloss" role="status"></p>
+          <p id="rod-error" class="notice" role="alert" hidden>
+            This rod could not be loaded.
+            <button id="rod-retry" type="button">Retry</button>
+          </p>
+        </fieldset>
+
+        <div class="transport" role="group" aria-label="Run">
+          <button id="play" type="button" class="primary">Play</button>
+          <button id="restart" type="button">Restart</button>
+        </div>
+
+        <fieldset class="bump-controls" id="bump-controls">
+          <legend>Bump here</legend>
+          <label>Where along the rod <input id="bump-place" type="range" min="0" max="1" step="0.01" value="0.3" /></label>
+          <label>How strong <input id="bump-size" type="range" min="-0.6" max="0.6" step="0.05" value="0.4" /></label>
+          <button id="bump" type="button">Bump</button>
+        </fieldset>
+      </section>
+
+      <section class="cards" id="cards" aria-label="The two bills">
+        <article class="card blue">
+          <h2><span class="marker square" aria-hidden="true"></span>Blue's bill</h2>
+          <p class="amount" id="bill-blue"></p>
+          <canvas class="trace" id="trace-blue" aria-hidden="true"></canvas>
+          <details class="card-details">
+            <summary>Details<span class="visually-hidden"> of Blue's bill</span></summary>
+            <p>Rod away from target <span id="away-blue"></span></p>
+            <p>Effort <span id="effort-blue"></span></p>
+          </details>
+        </article>
+        <article class="card orange">
+          <h2><span class="marker round" aria-hidden="true"></span>Orange's bill</h2>
+          <p class="amount" id="bill-orange"></p>
+          <canvas class="trace" id="trace-orange" aria-hidden="true"></canvas>
+          <details class="card-details">
+            <summary>Details<span class="visually-hidden"> of Orange's bill</span></summary>
+            <p>Rod away from target <span id="away-orange"></span></p>
+            <p>Effort <span id="effort-orange"></span></p>
+          </details>
+        </article>
+      </section>
+      <p class="bill-note">A bill grows while the rod is away from where that player wants it, and while that player pushes. Lower is better.</p>
+
+      <p id="sentence" class="sentence"></p>
+
+      <details class="details" id="details">
+        <summary>Details<span class="visually-hidden"> of the rod and the rules</span></summary>
+        <div id="details-body"></div>
+      </details>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

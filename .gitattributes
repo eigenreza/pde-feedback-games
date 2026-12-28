@@ -1,0 +1,4 @@
+# Text files keep Unix line ends on every system, so that the generated
+# files and the hashes recorded for them are the same everywhere.
+* text=auto eol=lf
+*.pdf binary

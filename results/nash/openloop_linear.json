@@ -1,0 +1,686 @@
+{
+ "ensemble_exponent": 2.0,
+ "cases": [
+  {
+   "weights": "S",
+   "n": 8,
+   "r1": 1.0,
+   "r2": 1.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 12.670111597711536,
+     "cost_2": 17.912293823227557,
+     "norm_K1": 7.484734317005233,
+     "norm_K2": 9.043922476399393,
+     "stability_margin": 1.5139721797165928,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 12.365893447129062,
+    "cost_2": 17.629116307025928,
+    "stable_eigenvalues": 10,
+    "separation": 0.886179221600137,
+    "antisymmetric_part_1": 0.3825598319159833,
+    "antisymmetric_part_2": 0.41850359774153617,
+    "costs_against_costates_1": 0.6769574257012866,
+    "costs_against_costates_2": 0.7632692330121781
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 12.664026793687052,
+     "cost_2": 17.93881811423935,
+     "gain_from_deviating_1": 4.6640476810672665e-05,
+     "gain_from_deviating_2": 8.787026118765856e-06,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.024003607748179782
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 12.840387164974397,
+     "cost_2": 19.538914010069973,
+     "gain_from_deviating_1": 0.17503631645137038,
+     "gain_from_deviating_2": 0.22246522347366024,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.5369629334326913
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 12.365893447129114,
+     "cost_2": 17.629116307025953,
+     "gain_from_deviating_1": 0.016656632853833956,
+     "gain_from_deviating_2": 0.020790484428907387,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.16174393334968512
+    }
+   },
+   "horizon_check": {
+    "horizons": [
+     5.0,
+     10.0,
+     20.0,
+     40.0,
+     80.0
+    ],
+    "changes": [
+     {
+      "from": 5.0,
+      "to": 10.0,
+      "cost_change": 0.006140511026071958,
+      "gain_change": 1.0
+     },
+     {
+      "from": 10.0,
+      "to": 20.0,
+      "cost_change": 5.9352547400234364e-05,
+      "gain_change": 0.01485211840951801
+     },
+     {
+      "from": 20.0,
+      "to": 40.0,
+      "cost_change": 5.084487476515135e-09,
+      "gain_change": 1.2002463194844012e-06
+     },
+     {
+      "from": 40.0,
+      "to": 80.0,
+      "cost_change": 6.638375604279458e-23,
+      "gain_change": 1.3555187352537705e-14
+     }
+    ],
+    "difference_to_selected": 1.741475941924137e-14
+   }
+  },
+  {
+   "weights": "S",
+   "n": 16,
+   "r1": 1.0,
+   "r2": 1.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 12.67011830643416,
+     "cost_2": 17.912219128257554,
+     "norm_K1": 7.484737285111799,
+     "norm_K2": 9.043917586272423,
+     "stability_margin": 1.513970402672225,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 12.365897111259875,
+    "cost_2": 17.629049422849864,
+    "stable_eigenvalues": 18,
+    "separation": 0.8861788603577962,
+    "antisymmetric_part_1": 0.38255984232694357,
+    "antisymmetric_part_2": 0.4185040456422276,
+    "costs_against_costates_1": 0.6769572655854951,
+    "costs_against_costates_2": 0.7632708165982413
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 12.66403249513338,
+     "cost_2": 17.938744585072076,
+     "gain_from_deviating_1": 4.664241689025495e-05,
+     "gain_from_deviating_2": 8.786159674789502e-06,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.024003582885482322
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 12.840392210917734,
+     "cost_2": 19.538853685385185,
+     "gain_from_deviating_1": 0.17503639068510926,
+     "gain_from_deviating_2": 0.222466067065465,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.5369637364239273
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 12.365897111259613,
+     "cost_2": 17.629049422849683,
+     "gain_from_deviating_1": 0.016656614061967834,
+     "gain_from_deviating_2": 0.020790691760895527,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.16174425224494532
+    }
+   }
+  },
+  {
+   "weights": "S",
+   "n": 32,
+   "r1": 1.0,
+   "r2": 1.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 12.670118299644644,
+     "cost_2": 17.912219232695687,
+     "norm_K1": 7.484737281676981,
+     "norm_K2": 9.04391759500739,
+     "stability_margin": 1.5139704056669545,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 12.365897108906962,
+    "cost_2": 17.629049516598293,
+    "stable_eigenvalues": 34,
+    "separation": 0.8861788604798961,
+    "antisymmetric_part_1": 0.3825598372420548,
+    "antisymmetric_part_2": 0.41850404361556126,
+    "costs_against_costates_1": 0.6769572444681641,
+    "costs_against_costates_2": 0.7632708080324684
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 12.664032489800936,
+     "cost_2": 17.938744687883013,
+     "gain_from_deviating_1": 4.664241424732999e-05,
+     "gain_from_deviating_2": 8.78616093471269e-06,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.024003582867666174
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 12.840392207963477,
+     "cost_2": 19.53885376611962,
+     "gain_from_deviating_1": 0.17503639053668021,
+     "gain_from_deviating_2": 0.22246606562307486,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.5369637348351655
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 12.365897108909651,
+     "cost_2": 17.6290495166019,
+     "gain_from_deviating_1": 0.01665661408826236,
+     "gain_from_deviating_2": 0.020790691457244145,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.16174425162259976
+    }
+   }
+  },
+  {
+   "weights": "L",
+   "n": 8,
+   "r1": 10.0,
+   "r2": 1.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 123.29262626984867,
+     "cost_2": 18.005335247908413,
+     "norm_K1": 7.354261006451225,
+     "norm_K2": 9.048963696961392,
+     "stability_margin": 1.5145433405407893,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 120.72268060707577,
+    "cost_2": 17.68952490437409,
+    "stable_eigenvalues": 10,
+    "separation": 0.917645703722201,
+    "antisymmetric_part_1": 0.40165312338809367,
+    "antisymmetric_part_2": 0.4180669289823313,
+    "costs_against_costates_1": 0.7009955139169275,
+    "costs_against_costates_2": 0.7619590757684978
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 123.24486022876384,
+     "cost_2": 18.020345378531008,
+     "gain_from_deviating_1": 2.803409179481399e-05,
+     "gain_from_deviating_2": 9.786508907389488e-06,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.026469338402142
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 127.2309844810927,
+     "cost_2": 19.52088797626121,
+     "gain_from_deviating_1": 0.19363890902646505,
+     "gain_from_deviating_2": 0.22581674853839975,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.535556961942214
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 120.72268060707567,
+     "cost_2": 17.689524904374036,
+     "gain_from_deviating_1": 0.017946024171879304,
+     "gain_from_deviating_2": 0.02051285850942739,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.1626461854974325
+    }
+   },
+   "horizon_check": {
+    "horizons": [
+     5.0,
+     10.0,
+     20.0,
+     40.0,
+     80.0
+    ],
+    "changes": [
+     {
+      "from": 5.0,
+      "to": 10.0,
+      "cost_change": 0.0033717343097991754,
+      "gain_change": 1.0
+     },
+     {
+      "from": 10.0,
+      "to": 20.0,
+      "cost_change": 2.5866637913729052e-05,
+      "gain_change": 0.007847883370449555
+     },
+     {
+      "from": 20.0,
+      "to": 40.0,
+      "cost_change": 1.5400048726161448e-09,
+      "gain_change": 4.825452111448809e-07
+     },
+     {
+      "from": 40.0,
+      "to": 80.0,
+      "cost_change": 3.440008246969146e-27,
+      "gain_change": 3.805641715815894e-15
+     }
+    ],
+    "difference_to_selected": 6.962180085234629e-15
+   }
+  },
+  {
+   "weights": "L",
+   "n": 16,
+   "r1": 10.0,
+   "r2": 1.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 123.29267896712258,
+     "cost_2": 18.005259891423826,
+     "norm_K1": 7.354263697718099,
+     "norm_K2": 9.04895879232349,
+     "stability_margin": 1.5145418113209457,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 120.72270406376315,
+    "cost_2": 17.68945784599713,
+    "stable_eigenvalues": 18,
+    "separation": 0.9176453990197369,
+    "antisymmetric_part_1": 0.40165312555566657,
+    "antisymmetric_part_2": 0.41806737692571483,
+    "costs_against_costates_1": 0.7009954238710782,
+    "costs_against_costates_2": 0.7619606849365009
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 123.24490321537537,
+     "cost_2": 18.020271373449194,
+     "gain_from_deviating_1": 2.8035629685769745e-05,
+     "gain_from_deviating_2": 9.785593076475982e-06,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.026469299898443707
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 127.23101708935097,
+     "cost_2": 19.52082831519256,
+     "gain_from_deviating_1": 0.19363893213072594,
+     "gain_from_deviating_2": 0.22581760384319022,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.5355577855310597
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 120.72270406376349,
+     "cost_2": 17.689457845997193,
+     "gain_from_deviating_1": 0.01794599854572913,
+     "gain_from_deviating_2": 0.020513067360488954,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.1626464985958759
+    }
+   }
+  },
+  {
+   "weights": "L",
+   "n": 32,
+   "r1": 10.0,
+   "r2": 1.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 123.29267889337325,
+     "cost_2": 18.00525999670545,
+     "norm_K1": 7.354263694161748,
+     "norm_K2": 9.048958801065517,
+     "stability_margin": 1.514541813997919,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 120.72270403260642,
+    "cost_2": 17.689457939970616,
+    "stable_eigenvalues": 34,
+    "separation": 0.9176453989198989,
+    "antisymmetric_part_1": 0.401653125505306,
+    "antisymmetric_part_2": 0.41806737490457835,
+    "costs_against_costates_1": 0.7009954237748307,
+    "costs_against_costates_2": 0.7619606763867167
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 123.24490315559659,
+     "cost_2": 18.0202714768709,
+     "gain_from_deviating_1": 2.8035627624901142e-05,
+     "gain_from_deviating_2": 9.785594389330846e-06,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.026469299894876803
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 127.23101705711665,
+     "cost_2": 19.520828395147465,
+     "gain_from_deviating_1": 0.19363893205445462,
+     "gain_from_deviating_2": 0.22581760238368406,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.5355577839238883
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 120.72270403259765,
+     "cost_2": 17.6894579399695,
+     "gain_from_deviating_1": 0.01794599858296709,
+     "gain_from_deviating_2": 0.020513067056666768,
+     "nearest_feedback_nash": 0,
+     "relative_distance_of_gains": 0.16264649798220013
+    }
+   }
+  },
+  {
+   "weights": "F",
+   "n": 8,
+   "r1": 1.0,
+   "r2": 10.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 414.02750484170997,
+     "cost_2": 2.3541667046877746,
+     "norm_K1": 44.964055502739946,
+     "norm_K2": 0.1368062379169642,
+     "stability_margin": 1.0315896918257534,
+     "unstable_left_by_1": 0,
+     "unstable_left_by_2": 2
+    },
+    {
+     "equilibrium": "alternating replies, other start",
+     "cost_1": 12.708670107851715,
+     "cost_2": 177.29491815207962,
+     "norm_K1": 7.487319069885126,
+     "norm_K2": 8.94560176674152,
+     "stability_margin": 1.4887856992525577,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    },
+    {
+     "equilibrium": "Newton search",
+     "cost_1": 168.32093524164242,
+     "cost_2": 51.0494496788771,
+     "norm_K1": 20.850296871749222,
+     "norm_K2": 2.61936694414664,
+     "stability_margin": 0.47086235529944054,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 2
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 12.385938684602953,
+    "cost_2": 174.66382035256038,
+    "stable_eigenvalues": 10,
+    "separation": 0.8923918764380825,
+    "antisymmetric_part_1": 0.3820667893514956,
+    "antisymmetric_part_2": 0.42472131509154093,
+    "costs_against_costates_1": 0.6771520537591736,
+    "costs_against_costates_2": 0.7806970542078572
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 12.697045869072872,
+     "cost_2": 177.5977054900635,
+     "gain_from_deviating_1": 5.2921124729287835e-05,
+     "gain_from_deviating_2": 6.0380080908353515e-06,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.02551538391425809
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 12.833791299517834,
+     "cost_2": 194.9725351753401,
+     "gain_from_deviating_1": 0.17655807943058438,
+     "gain_from_deviating_2": 0.2315326295884064,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.5538906389496846
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 12.385938684602941,
+     "cost_2": 174.66382035256044,
+     "gain_from_deviating_1": 0.01667042878929813,
+     "gain_from_deviating_2": 0.021884225411589298,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.16831705102030345
+    }
+   },
+   "horizon_check": {
+    "horizons": [
+     5.0,
+     10.0,
+     20.0,
+     40.0,
+     80.0
+    ],
+    "changes": [
+     {
+      "from": 5.0,
+      "to": 10.0,
+      "cost_change": 0.08410100463272933,
+      "gain_change": 1.0
+     },
+     {
+      "from": 10.0,
+      "to": 20.0,
+      "cost_change": 0.0005821477441764431,
+      "gain_change": 0.1467468097648767
+     },
+     {
+      "from": 20.0,
+      "to": 40.0,
+      "cost_change": 4.617286624871646e-08,
+      "gain_change": 1.2462653810589187e-05
+     },
+     {
+      "from": 40.0,
+      "to": 80.0,
+      "cost_change": 1.5967192696472075e-19,
+      "gain_change": 6.752821771190418e-14
+     }
+    ],
+    "difference_to_selected": 5.313881729386189e-14
+   }
+  },
+  {
+   "weights": "F",
+   "n": 16,
+   "r1": 1.0,
+   "r2": 10.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 414.0333106436876,
+     "cost_2": 2.35327066216847,
+     "norm_K1": 44.964583699909,
+     "norm_K2": 0.13675989177133543,
+     "stability_margin": 1.0315977736828934,
+     "unstable_left_by_1": 0,
+     "unstable_left_by_2": 2
+    },
+    {
+     "equilibrium": "alternating replies, other start",
+     "cost_1": 12.708671941968959,
+     "cost_2": 177.29484313660302,
+     "norm_K1": 7.487319742571935,
+     "norm_K2": 8.945601277554351,
+     "stability_margin": 1.4887855312649587,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    },
+    {
+     "equilibrium": "Newton search",
+     "cost_1": 168.32028607626722,
+     "cost_2": 51.0495734137412,
+     "norm_K1": 20.850230589608014,
+     "norm_K2": 2.6193748774506234,
+     "stability_margin": 0.47086029080512304,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 2
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 12.385940180552044,
+    "cost_2": 174.6637532495267,
+    "stable_eigenvalues": 18,
+    "separation": 0.8923918476620747,
+    "antisymmetric_part_1": 0.38206676132311074,
+    "antisymmetric_part_2": 0.42472136011992356,
+    "costs_against_costates_1": 0.6771518721297805,
+    "costs_against_costates_2": 0.7806972208160742
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 12.697047595594976,
+     "cost_2": 177.597631578801,
+     "gain_from_deviating_1": 5.292131762193944e-05,
+     "gain_from_deviating_2": 6.0379589931128894e-06,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.0255153828038243
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 12.833793030524637,
+     "cost_2": 194.9724742917334,
+     "gain_from_deviating_1": 0.17655808781656548,
+     "gain_from_deviating_2": 0.23153271711442489,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.5538907226594041
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 12.38594018055212,
+     "cost_2": 174.66375324952733,
+     "gain_from_deviating_1": 0.016670427106604185,
+     "gain_from_deviating_2": 0.021884247149045768,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.16831708298239367
+    }
+   }
+  },
+  {
+   "weights": "F",
+   "n": 32,
+   "r1": 1.0,
+   "r2": 10.0,
+   "feedback_nash": [
+    {
+     "equilibrium": "alternating replies",
+     "cost_1": 414.0333024320505,
+     "cost_2": 2.3532719197929444,
+     "norm_K1": 44.964582952297356,
+     "norm_K2": 0.13675995731413226,
+     "stability_margin": 1.0315977622251162,
+     "unstable_left_by_1": 0,
+     "unstable_left_by_2": 2
+    },
+    {
+     "equilibrium": "alternating replies, other start",
+     "cost_1": 12.70867194230164,
+     "cost_2": 177.2948432416131,
+     "norm_K1": 7.487319742224109,
+     "norm_K2": 8.945601278446784,
+     "stability_margin": 1.4887855315611045,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 1
+    },
+    {
+     "equilibrium": "Newton search",
+     "cost_1": 168.32028716728598,
+     "cost_2": 51.04957317928311,
+     "norm_K1": 20.85023070226587,
+     "norm_K2": 2.6193748638307826,
+     "stability_margin": 0.4708602943331319,
+     "unstable_left_by_1": 1,
+     "unstable_left_by_2": 2
+    }
+   ],
+   "open_loop_nash": {
+    "cost_1": 12.385940181332248,
+    "cost_2": 174.66375334386163,
+    "stable_eigenvalues": 34,
+    "separation": 0.8923918476815706,
+    "antisymmetric_part_1": 0.3820667562988278,
+    "antisymmetric_part_2": 0.4247213600220801,
+    "costs_against_costates_1": 0.6771518510603582,
+    "costs_against_costates_2": 0.7806972204677016
+   },
+   "fits": {
+    "costs": {
+     "stable": true,
+     "cost_1": 12.697047596080504,
+     "cost_2": 177.59763168220508,
+     "gain_from_deviating_1": 5.292131739551112e-05,
+     "gain_from_deviating_2": 6.0379591478712655e-06,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.025515382801682956
+    },
+    "costates": {
+     "stable": true,
+     "cost_1": 12.833793031238573,
+     "cost_2": 194.9724743736148,
+     "gain_from_deviating_1": 0.17655808778727844,
+     "gain_from_deviating_2": 0.23153271696835628,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.5538907225006312
+    },
+    "costate_map": {
+     "stable": true,
+     "cost_1": 12.385940181331291,
+     "cost_2": 174.663753343857,
+     "gain_from_deviating_1": 0.016670427108339787,
+     "gain_from_deviating_2": 0.021884247118633064,
+     "nearest_feedback_nash": 1,
+     "relative_distance_of_gains": 0.16831708292610986
+    }
+   }
+  }
+ ]
+}
